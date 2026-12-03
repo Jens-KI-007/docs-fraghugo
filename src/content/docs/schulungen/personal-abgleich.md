@@ -31,7 +31,7 @@ kommt über die Mitarbeiterliste hinein. Je Quelle gibt es eine Karte.
 | Änderungen kommen sofort an | ja, mit Webhook-Recht; sonst nachts | nachts | nachts |
 | Ausgeschiedene stilllegen | ja (Status oder Austrittsdatum) | ja (deaktiviertes Konto) | ja (gesperrtes oder archiviertes Konto) |
 | Nachweise zurück ins System (PDF in der Personalakte) | ja, auf Wunsch | nein | nein |
-| Vorschau vor dem ersten Abgleich | ja | nein | ja |
+| Auswahl und Vorschau vor dem ersten Abgleich | ja | ja | ja |
 | Bedingung beim Anbieter | Personio-Tarif „Core Pro“ | Zustimmung eines Administrators in Microsoft 365 | Delegierung durch einen Super-Administrator in der Google-Admin-Konsole |
 | In Hugo enthalten in | jedem bezahlten Tarif von Hugo Learn (Standard, Premium) und Hugo Safe (Basis, Komplett), auch als Teil eines Datenschutz-Tarifs oder einer Suite | Hugo Learn Premium, Datenschutz-Suite Pro und Premium, Compliance-Suite Pro und Enterprise | wie Personio |
 
@@ -40,6 +40,26 @@ Wie Sie die Quellen verbinden:
 - [Personio verbinden](/schulungen/personio/) — Zugangsdaten anlegen, Vorschau, Einstellungen, Nachweise ablegen.
 - [Microsoft 365 verbinden](/schulungen/m365-integration/) — Zustimmung im Microsoft-Dialog, Berechtigungen.
 - [Google Workspace verbinden](/schulungen/google-workspace/) — Delegierung in der Admin-Konsole, Domain, Vorschau.
+
+## Wen Hugo übernimmt: Auswahl vor dem Abgleich
+
+In jedem Verzeichnis stehen auch Konten, die keine Menschen sind: Sammelpostfächer wie „info@“ oder „ausbildung@“,
+Scanner, Besprechungsräume, Testkonten. Deshalb übernimmt Hugo nach dem Verbinden **niemanden ungefragt**. Zuerst
+erscheint eine Liste aller Konten mit einem Häkchen je Person:
+
+- **Häkchen herausnehmen** heißt: Hugo übernimmt dieses Konto nicht. Das gilt dauerhaft — auch der nächtliche Abgleich
+  holt es nicht zurück, selbst wenn sich die E-Mail-Adresse ändert.
+- **Auffällige Konten** (ohne Vor- und Nachnamen, typische Sammeladressen wie „info@“ oder „scan@“, bei Microsoft 365
+  Konten ohne Lizenz) sind markiert und schon abgewählt. Das ist nur ein Vorschlag — prüfen Sie ihn.
+- **Suche und Filter** („Neu“, „Schon in Hugo“, „Auffällig“, „Nicht übernehmen“) helfen bei großen Verzeichnissen;
+  „Alle abwählen“ und „Diese übernehmen“ wirken auf die gerade gezeigten Zeilen.
+- Reichen die Plätze Ihres Tarifs nicht, sagt die Liste, wie viele Personen fehlen würden.
+- **„Auswahl übernehmen und abgleichen“** speichert die Auswahl und startet den ersten Abgleich. Bis dahin gleicht
+  Hugo diese Verbindung auch nachts nicht ab.
+
+Später öffnen Sie die Liste über **Auswahl und Vorschau** auf der Karte der Quelle. Nehmen Sie dort das Häkchen bei
+einer Person heraus, die schon in Hugo ist, wird sie nach einer Rückfrage **stillgelegt** (nicht gelöscht, Nachweise
+bleiben). Setzen Sie es wieder, holt Hugo sie zurück, sofern ein Platz frei ist.
 
 ## Was der Abgleich tut
 
@@ -69,5 +89,6 @@ Für andere Personalsysteme gibt es keine direkte Anbindung. Legen Sie Mitarbeit
 |---|---|---|
 | Menüpunkt „Personal-Abgleich“ fehlt | Ihr Tarif enthält keine Quelle (zum Beispiel Hugo Learn kostenlos oder Datenschutz Lite), Sie haben nur Hugo Safe gebucht, oder Sie sind als Mitarbeiterin oder Mitarbeiter angemeldet. | Mit Hugo Safe über **Hinzufügen** in der Mitarbeiterliste; sonst Tarif prüfen oder einen Hauptadministrator fragen. |
 | „Keine Berechtigung“ | Ihre Rolle darf Schulungen nicht verwalten. | Einen Hauptadministrator bitten, das Recht zu geben. |
-| Personen erscheinen nicht | Keine freien Plätze, fehlende E-Mail-Adresse oder ausgeschlossene Abteilung. | Der Grund steht auf der Karte bzw. in der Vorschau. |
+| Personen erscheinen nicht | In der Auswahl abgewählt, keine freien Plätze, fehlende E-Mail-Adresse oder ausgeschlossene Abteilung. | Unter **Auswahl und Vorschau** den Filter „Nicht übernehmen“ prüfen; die übrigen Gründe stehen auf der Karte bzw. in der Vorschau. |
+| Nach dem Verbinden ist noch niemand übernommen | Die Auswahl ist noch offen. | Auf der Karte **Auswahl treffen** wählen und „Auswahl übernehmen und abgleichen“ klicken. |
 | Eine Person steht doppelt | Sie wurde von Hand mit anderer E-Mail-Adresse angelegt. | Die von Hand angelegte Person stilllegen; der Abgleich fasst sie nicht an. |

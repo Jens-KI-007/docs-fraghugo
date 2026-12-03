@@ -3,6 +3,12 @@ title: Was ist neu
 description: Die App ist neu geordnet — Bereiche statt Einzelpunkte, „Ihr Weg“ auf der Startseite. Hier steht, wo Sie jeden bisherigen Menüpunkt finden.
 ---
 
+## Dezember 2026: Auswahl vor dem Personal-Abgleich
+
+Bevor Hugo Mitarbeitende aus Microsoft 365, Personio oder Google Workspace übernimmt, sehen Sie alle Konten mit einem
+Häkchen und wählen Sammelpostfächer, Geräte oder Testkonten ab. Hugo merkt sich das dauerhaft. Auffällige Konten sind
+schon markiert. [Wen Hugo übernimmt](/schulungen/personal-abgleich/#wen-hugo-übernimmt-auswahl-vor-dem-abgleich)
+
 ## November 2026: Aufgaben in Ihrem Werkzeug
 
 Hugo schreibt, was als Nächstes fällig ist, als Aufgaben in Microsoft Planner oder über eine Web-Adresse in Make,

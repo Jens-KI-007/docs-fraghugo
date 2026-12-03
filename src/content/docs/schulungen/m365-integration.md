@@ -9,7 +9,7 @@ Wenn Ihre Firma Microsoft 365 nutzt, haben Sie dort schon alle Mitarbeiter mit M
 
 ## Was synchronisiert wird
 
-- **Mitarbeiter** (alle aktiven Konten in Ihrem Microsoft-365-Verzeichnis): Name, E-Mail-Adresse, Abteilung
+- **Mitarbeiter** (die aktiven Konten in Ihrem Microsoft-365-Verzeichnis, die Sie in der Auswahl nicht abgewählt haben): Name, E-Mail-Adresse, Abteilung
 - **Neue Konten** — neuer Benutzer in Microsoft 365 → beim nächsten Abgleich in Hugo, ohne Konto und ohne Mail.
   Eingeladen wird er, sobald Sie ihm eine Schulung zuweisen.
 - **Off-Boarding** — deaktiviertes oder entferntes Konto → in Hugo stillgelegt, die Nachweise bleiben
@@ -20,8 +20,13 @@ Wenn Ihre Firma Microsoft 365 nutzt, haben Sie dort schon alle Mitarbeiter mit M
    „Verbinden“ klicken. Der Überblick über alle Quellen steht auf der Seite [Personal-Abgleich](/schulungen/personal-abgleich/).
 2. **Zustimmung bei Microsoft** — ein Administrator Ihres Microsoft 365 meldet sich an und erlaubt Hugo, das
    Verzeichnis zu lesen.
-3. **Erster Abgleich** — dauert je nach Größe des Verzeichnisses 1–5 Minuten.
-4. Danach gleicht Hugo **jede Nacht** ab; „Jetzt abgleichen“ startet einen Lauf von Hand.
+3. **Auswahl** — Hugo zeigt alle Konten aus dem Verzeichnis mit einem Häkchen. Nehmen Sie es bei Konten heraus, die
+   keine Mitarbeitenden sind (Sammelpostfächer, Geräte, Testkonten). Konten ohne Vor- und Nachnamen, typische
+   Sammeladressen und Konten ohne Microsoft-Lizenz sind markiert und schon abgewählt. Mehr dazu unter
+   [Wen Hugo übernimmt](/schulungen/personal-abgleich/#wen-hugo-übernimmt-auswahl-vor-dem-abgleich).
+4. **Erster Abgleich** — mit „Auswahl übernehmen und abgleichen“. Vorher übernimmt Hugo niemanden, auch nachts nicht.
+5. Danach gleicht Hugo **jede Nacht** ab; „Jetzt abgleichen“ startet einen Lauf von Hand, „Auswahl und Vorschau“
+   öffnet die Liste wieder.
 
 Microsoft 365 gehört zu Hugo Learn Premium, zur Datenschutz-Suite Pro und Premium und zur Compliance-Suite Pro und
 Enterprise.
