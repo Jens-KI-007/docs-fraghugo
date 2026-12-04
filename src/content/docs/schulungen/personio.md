@@ -34,23 +34,31 @@ Personio.
 
 1. In Personio **Einstellungen → Marketplace → Verbundene Integrationen** öffnen.
 2. **„Individuelle Integration erstellen“** wählen und als Namen zum Beispiel „frag.hugo“ eintragen.
-3. Das Recht **„Mitarbeitende lesen“** geben, mit den Feldern Vorname, Nachname, E-Mail, Status, Eintritts- und
-   Austrittsdatum und Abteilung. Mehr Felder braucht Hugo nicht; was Sie nicht freigeben, liest Hugo nicht.
-4. Das Recht **„Dokumente lesen und schreiben“** geben, wenn Hugo Nachweise in Personio ablegen soll.
-5. Das Recht **„Webhooks lesen und schreiben“** geben, damit Änderungen sofort ankommen. Ohne dieses Recht gleicht
+3. Das Recht **„Mitarbeitende lesen“** geben und bei den **lesbaren Attributen** Vorname, Nachname, E-Mail, Status,
+   Eintrittsdatum, Austrittsdatum und Abteilung anhaken. Mehr Felder braucht Hugo nicht; was Sie nicht freigeben, liest
+   Hugo nicht. **Wichtig:** Das Recht allein reicht nicht — ohne die Haken bei den Attributen liefert Personio nur die
+   Personalnummer, und Hugo kann niemanden übernehmen.
+4. Das Recht **„Organisationseinheiten lesen“** geben, damit Hugo die Namen der Abteilungen kennt. Ohne dieses Recht
+   übernimmt Hugo die Personen ohne Abteilung.
+5. Das Recht **„Dokumente lesen und schreiben“** geben, wenn Hugo Nachweise in Personio ablegen soll.
+6. Das Recht **„Webhooks lesen und schreiben“** geben, damit Änderungen sofort ankommen. Ohne dieses Recht gleicht
    Hugo nur einmal pro Nacht ab.
-6. **Client-ID** und **Client-Secret** kopieren. Das Secret zeigt Personio nur einmal an.
+7. **Client-ID** und **Client-Secret** kopieren. Das Secret zeigt Personio nur einmal an.
 
-Die sechs Schritte stehen auch in Hugo in der Karte „Personio“ unter **So legen Sie die Zugangsdaten in Personio an**:
+Die Schritte stehen auch in Hugo in der Karte „Personio“ unter **So legen Sie die Zugangsdaten in Personio an**:
 
-<img src="/screenshots/schulungen/personio-1-anleitung.webp" alt="Karte „Personio“ mit der Pille „Nicht verbunden“, aufgeklappter Anleitung in sechs Schritten, dem Hinweis „Sie brauchen dafür den Personio-Tarif Core Pro“, den leeren Feldern Client-ID und Client-Secret und dem Knopf „Verbindung prüfen“" width="1072" height="715" loading="lazy" />
+<img src="/screenshots/schulungen/personio-1-anleitung.webp" alt="Karte „Personio“ mit der Pille „Nicht verbunden“, aufgeklappter Anleitung, dem Hinweis „Sie brauchen dafür den Personio-Tarif Core Pro“, den leeren Feldern Client-ID und Client-Secret und dem Knopf „Verbindung prüfen“" width="1072" height="715" loading="lazy" />
 
 ### 2. Verbindung prüfen
 
 Tragen Sie Client-ID und Client-Secret ein und klicken Sie auf **Verbindung prüfen**. Hugo meldet sich bei Personio
-an, liest nur und speichert noch nichts. Das Ergebnis zeigt drei Zeilen mit Haken oder Kreuz:
+an, liest nur und speichert noch nichts. Das Ergebnis zeigt je Recht eine Zeile mit Haken oder Kreuz:
 
 - **Mitarbeitende lesen** — ohne dieses Recht geht es nicht weiter; die Anleitung klappt dann von selbst auf.
+- **Name, E-Mail und Status lesen** — Kreuz heißt: Die lesbaren Attribute sind nicht angehakt (Schritt 3). Hugo zeigt
+  dann „Personio liefert nur die Personalnummern“. Haken Sie die Attribute in Personio an und klicken Sie auf
+  **Erneut prüfen** — die Zugangsdaten bleiben dieselben.
+- **Namen der Abteilungen lesen** — ohne das Recht aus Schritt 4 bleiben die Abteilungen leer.
 - **Dokumente ablegen (für Schulungsnachweise)** — nur nötig, wenn Sie Nachweise in Personio ablegen möchten.
 - **Änderungen sofort erhalten (Webhooks)** — sonst gleicht Hugo nur nachts ab.
 
@@ -171,14 +179,16 @@ Möchten Sie, dass Hugo gar nicht mehr zugreifen kann, löschen Sie zusätzlich 
 
 | Meldung | Ursache | Lösung |
 |---|---|---|
+| „Personio liefert nur die Personalnummern“ / in der Vorschau nur Nummern statt Namen | Bei der Integration sind die lesbaren Attribute nicht angehakt. | In Personio die Integration öffnen und Vorname, Nachname, E-Mail, Status, Eintrittsdatum, Austrittsdatum und Abteilung anhaken (Schritt 3). Dann **Erneut prüfen** bzw. die **Vorschau** öffnen; die Namen erscheinen ohne neue Zugangsdaten. |
+| Abteilungen bleiben leer | Das Recht „Organisationseinheiten lesen“ fehlt. | Recht ergänzen (Schritt 4); der nächste Abgleich trägt die Abteilungen nach. |
 | „Client-ID oder Secret stimmen nicht.“ | Tippfehler beim Kopieren, oder die Integration wurde in Personio gelöscht. | Werte neu aus Personio kopieren; das Secret notfalls in Personio neu erzeugen. |
 | „Personio verweigert den Zugriff. Bitte die Rechte der Integration in Personio prüfen.“ / Kreuz bei „Mitarbeitende lesen“ | Das Recht „Mitarbeitende lesen“ fehlt. | In Personio bei der Integration das Recht ergänzen (Schritt 3), dann **Erneut prüfen**. |
 | „Ihr Tarif hat noch … freie Plätze, … Personen würden nicht angelegt.“ | Mehr neue Mitarbeitende als freie Plätze. | Plätze erweitern oder Abteilungen ausschließen; Änderungen und Stilllegungen laufen trotzdem. |
 | „… Personen ohne E-Mail-Adresse in Personio“ | In Personio fehlt die E-Mail-Adresse oder das Feld ist nicht freigegeben. | Adresse in Personio eintragen bzw. das Feld E-Mail für die Integration freigeben; der nächste Lauf übernimmt die Person. |
 | „Dokumentkategorie in Personio nicht gefunden. Bitte in den Einstellungen neu wählen.“ | Die gewählte Kategorie wurde in Personio umbenannt oder gelöscht. | Kategorie neu wählen, dann **Bisherige Nachweise nachtragen**. |
-| „Schreiben von Dokumenten ist in Personio nicht freigegeben.“ | Das Recht „Dokumente lesen und schreiben“ fehlt. | Recht ergänzen (Schritt 4), dann **Bisherige Nachweise nachtragen**. |
+| „Schreiben von Dokumenten ist in Personio nicht freigegeben.“ | Das Recht „Dokumente lesen und schreiben“ fehlt. | Recht ergänzen (Schritt 5), dann **Bisherige Nachweise nachtragen**. |
 | „Mitarbeiter in Personio nicht gefunden.“ | Die Person wurde in Personio gelöscht. | Nichts zu tun; der Nachweis bleibt in Hugo. |
-| Änderungen kommen erst am nächsten Morgen an | Das Webhook-Recht fehlt. | Recht „Webhooks lesen und schreiben“ ergänzen (Schritt 5) und neu verbinden. |
+| Änderungen kommen erst am nächsten Morgen an | Das Webhook-Recht fehlt. | Recht „Webhooks lesen und schreiben“ ergänzen (Schritt 6) und neu verbinden. |
 
 ## Verwandte Seiten
 
