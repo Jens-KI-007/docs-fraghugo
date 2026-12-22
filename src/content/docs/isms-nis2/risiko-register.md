@@ -1,43 +1,42 @@
 ---
 title: Risiko-Register
-description: Bedrohungen pro Asset identifizieren, bewerten, priorisieren. Mit Heat-Map und Hugo-Vorschlägen.
+description: Risiken nach Eintrittswahrscheinlichkeit und Schaden bewerten, 47 Gefährdungen des BSI übernehmen und die Behandlung festhalten.
 ---
 
 ![Risiko-Register mit Heat-Map](/screenshots/isms-nis2/risiko-register.png)
 
-Hier listen Sie auf, **was schief gehen kann**. Pro Risiko: Wahrscheinlichkeit × Schadenshöhe = Risikowert.
+Hier steht, **was schiefgehen kann**, wie wahrscheinlich es ist und was Sie dagegen tun.
 
-## Risiko anlegen
+## Mit den Gefährdungen des BSI beginnen
 
-Sie geben pro Risiko ein:
-- **Asset** (welches Ihrer Assets ist betroffen)
-- **Bedrohung** — was kann passieren (Hardware-Ausfall, Phishing-Angriff, Insider-Diebstahl, Naturkatastrophe, Lieferanten-Pleite, Cyber-Erpressung, ...)
-- **Wahrscheinlichkeit**: sehr gering / gering / mittel / hoch / sehr hoch
-- **Schadenshöhe**: sehr gering / gering / mittel / hoch / sehr hoch
-- **Risikowert** — automatisch berechnet (Matrix 5×5)
-- **Bisherige Maßnahmen** — was schützt schon
-- **Verbleibendes Risiko** nach Maßnahmen
-- **Entscheidung**: akzeptieren / mindern / übertragen (Versicherung) / vermeiden
+Mit **47 BSI-Gefährdungen importieren** übernehmen Sie die elementaren Gefährdungen des BSI (G 0.1 bis G 0.47) als
+Risiken. Hugo trägt Startwerte ein. Das sind Platzhalter: Gehen Sie jedes Risiko durch und bewerten Sie es für Ihren
+Betrieb. Ein zweiter Import legt nichts doppelt an.
 
-## Hugo-Bedrohungs-Katalog
+## Ein Risiko anlegen oder bewerten
 
-Klicken Sie „Bedrohungen vorschlagen“ → Hugo zeigt Ihnen die typischen Bedrohungen für die Asset-Klasse, basierend auf BSI-Grundschutz-Bausteinen + ENISA-Empfehlungen. Sie können die übernehmen oder ignorieren.
+- **Bedrohung** aus der Liste des BSI
+- **Schwachstelle / Kontext**: warum es bei Ihnen passieren könnte und welche Systeme betroffen wären
+- **Eintrittswahrscheinlichkeit** von 1 bis 5
+- **Schaden** von 1 bis 5, getrennt für Vertraulichkeit, Integrität und Verfügbarkeit
+- **Behandlung**, zum Beispiel reduzieren oder akzeptieren
+- **Status**: offen, in Behandlung, akzeptiert oder erledigt
 
-## Heat-Map
+Der Risikowert ist die Eintrittswahrscheinlichkeit mal dem höchsten der drei Schadenswerte. Ab 9 zählt ein Risiko als hoch.
 
-Visualisierung: Wahrscheinlichkeit × Schadenshöhe als 5×5-Matrix, jeder Punkt ein Risiko. Roter Quadrant oben rechts = hohe Priorität.
+## Matrix und Filter
 
-## Top-10-Liste
+Die 5×5-Matrix zeigt, wie sich Ihre Risiken verteilen. Über die Kennzahlen darüber filtern Sie auf hohe oder offene
+Risiken. Die Matrix gibt es unter [Berichte](/isms-nis2/isms-reports/) auch zum Herunterladen.
 
-Für GF-Meeting: Liste der 10 größten Risiken mit einem Klick. Wird auch im NIS2-Bericht und Jahres-Audit verwendet.
+## Was Sie selbst festhalten
 
-## Tracking
-
-- **Risikowert verändert sich** über Zeit (Cyber-Angriffe werden wahrscheinlicher, Ihre Maßnahmen verbessern Schutz). Hugo erinnert Sie an Re-Bewertung jährlich.
-- **Risiko geschlossen** wenn der Asset abgeschaltet ist oder die Bedrohung nicht mehr relevant (z.B. Software ausgemustert).
+Hugo speichert je Risiko einen Wert, kein gesondertes Restrisiko. Hat eine Maßnahme gewirkt, bewerten Sie das Risiko neu
+und ändern den Status. An die nächste Bewertung erinnert Hugo nicht, legen Sie dafür einen festen Termin im Jahr fest.
+Ein älteres Risiko-Register aus Excel können Sie am Ende der Seite als Dokument ablegen.
 
 ## Tipps
 
-- **Nicht zu kleinteilig** — 50 Risiken sind realistisch zu managen, 500 niemand pflegt.
-- **Konsistenz** — wenn „Phishing“ wahrscheinlich hoch ist für E-Mail, sollte es für gleiche Systeme auch hoch sein. Hugo prüft das.
-- **Maßnahmen müssen wirken** — wenn Sie nach Maßnahmen das Risiko nicht reduzieren, haben Sie die falsche Maßnahme.
+- **Streichen Sie, was nicht passt.** Ein kurzes Register, das Sie pflegen, hilft mehr als ein vollständiges, das veraltet.
+- **Bewerten Sie zu zweit.** IT und Fachabteilung schätzen Schaden oft unterschiedlich ein.
+- **Löschen mit Bedacht:** Mit dem Risiko verschwinden auch die ihm zugeordneten Maßnahmen.

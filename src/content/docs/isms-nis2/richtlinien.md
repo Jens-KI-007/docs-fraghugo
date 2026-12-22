@@ -1,63 +1,41 @@
 ---
 title: Richtlinien (Policies)
-description: Schriftliche Sicherheitsregeln Ihrer Firma — Passwort, Backup, Notfall, Off-Boarding, ...
+description: 47 Muster-Richtlinien übernehmen, anpassen, in Kraft setzen und von Ihren Mitarbeitenden bestätigen lassen.
 ---
 
 ![Richtlinien-Übersicht](/screenshots/isms-nis2/richtlinien.png)
 
-Maßnahmen müssen schriftlich fixiert werden — sonst kann niemand danach handeln und kein Auditor das prüfen. Das sind Richtlinien.
+Eine Regel, die nirgends steht, kann niemand befolgen und kein Auditor prüfen. Hugo bringt **47 Muster-Richtlinien** mit,
+die Sie auf Ihren Betrieb zuschneiden.
 
-## Standard-Richtlinien (Templates)
+## Von der Vorlage zur gültigen Richtlinie
 
-Hugo bietet ~30 vorgefertigte Richtlinien:
+1. **Lesen:** Wählen Sie links eine Muster-Richtlinie aus.
+2. **Übernehmen:** Hugo legt eine Kopie als Entwurf unter **Eigene Richtlinien** an. Das Muster bleibt unverändert.
+3. **Anpassen:** Ändern Sie den Text. Tragen Sie Ihre Systeme, Zuständigkeiten und Fristen ein.
+4. **Freigeben lassen:** Legen Sie den Text der Geschäftsführung vor. Diese Freigabe läuft außerhalb von Hugo.
+5. **In Kraft setzen:** Stellen Sie den Stand auf **In Kraft** und tragen Sie **Gültig ab** ein.
+6. **Bestätigen lassen:** Schicken Sie die Richtlinie an Ihre Mitarbeitenden.
 
-- **Informationssicherheits-Leitlinie** (Dach-Policy)
-- **Passwort-Richtlinie**
-- **Backup- und Recovery-Richtlinie**
-- **Notfall- und Wiederanlauf-Richtlinie** (BCP)
-- **Mobile-Device-Richtlinie**
-- **Home-Office-Richtlinie**
-- **Cloud-Nutzungs-Richtlinie**
-- **Email-Sicherheits-Richtlinie**
-- **Social-Media-Richtlinie**
-- **KI-Nutzungs-Richtlinie** (immer wichtiger!)
-- **Off-Boarding-Richtlinie**
-- **Lieferanten-Sicherheits-Richtlinie**
-- **Pen-Test-Richtlinie**
-- **Vorfall-Reaktions-Plan (IRP)**
-- ... und mehr
+Zu jeder eigenen Richtlinie gehören Titel, Stand (Entwurf, In Kraft oder Archiviert), Fassung, Gültig ab, Nächste
+Überprüfung und der Text.
 
-## Pro Richtlinie
+## Bestätigung durch die Mitarbeitenden
 
-- **Titel + Version**
-- **Geltungsbereich** (gesamt / Bereich X)
-- **Verantwortlicher Owner**
-- **Inhalt** — Markdown-Editor mit Vorlagen
-- **In Kraft seit** — Datum
-- **Nächste Review** — Plattform erinnert
-- **Freigegeben von** — Geschäftsführer-Unterschrift erforderlich
-- **Mitarbeiter-Bestätigungen** — wer hat die Richtlinie zur Kenntnis genommen
+Mit **Sign-Off an alle Mitarbeiter senden** bekommt jede Person mit hinterlegter E-Mail-Adresse einen eigenen Link. Sie
+liest die Richtlinie und bestätigt sie, ein Konto braucht sie dafür nicht.
 
-## Workflow
+An der Richtlinie sehen Sie danach, wie viele bestätigt haben. Klappen Sie die Zeile auf, steht dort je Person, ob und
+wann sie bestätigt hat, ob die Bestätigung noch offen oder der Link abgelaufen ist.
 
-1. Vorlage öffnen
-2. Anpassen (auf Ihre Firma, Ihre Tools, Ihre Größe)
-3. Geschäftsführung freigibt
-4. **An Mitarbeiter verteilen** — automatischer Versand per Mail, mit „Gelesen-und-verstanden“-Bestätigung
-5. Re-Approval mind. jährlich
+## Neue Fassung
 
-## Versionierung
-
-Jede Änderung erzeugt eine neue Version. Alte Versionen bleiben einsehbar — wichtig im Streitfall („Welche Policy galt am Datum X?“).
-
-## Verteilung an Mitarbeiter
-
-- **Per Mail** mit Lesebestätigungs-Link
-- **Mitarbeiter-Portal** — neue Richtlinie erscheint auf der persönlichen Übersicht
-- **Microsoft Teams / Slack** — Webhook-Push
+Ändern Sie eine Richtlinie, erhöhen Sie die Fassung. Hugo bewahrt den alten Wortlaut nicht auf. Müssen Sie später
+nachweisen, was an einem bestimmten Tag galt, legen Sie die alte Fassung vorher als Dokument ab. Schicken Sie die neue
+Fassung danach wieder zur Bestätigung.
 
 ## Tipps
 
-- **Kurz halten** — eine Passwort-Policy mit 30 Seiten liest niemand. 1-2 Seiten reichen.
-- **Konkret** — „Sichere Passwörter“ ist sinnlos. „Mindestens 12 Zeichen, 2FA Pflicht, kein Mehrfachgebrauch“ ist umsetzbar.
-- **Lebendiges Dokument** — wenn Sie ein Tool wechseln, Richtlinie anpassen, nicht ignorieren.
+- **Kurz schreiben.** Eine Passwort-Richtlinie von zwei Seiten wird gelesen, eine von dreißig nicht.
+- **Konkret werden.** „Mindestens 12 Zeichen und ein zweiter Faktor“ lässt sich befolgen, „sichere Passwörter“ nicht.
+- **Überprüfung eintragen.** Das Datum steht an der Richtlinie, eine Erinnerung verschickt Hugo nicht.

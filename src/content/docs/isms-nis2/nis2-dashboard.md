@@ -1,48 +1,46 @@
 ---
 title: NIS2-Dashboard
-description: Ihr NIS2-Compliance-Stand auf einen Blick — Pflichten, Lücken, nächste Schritte.
+description: Ihr Stand bei den NIS2-Pflichten in acht Bereichen und die nächsten Schritte, sortiert nach Wirkung.
 ---
 
 ![NIS2-Dashboard mit Compliance-Ampel](/screenshots/isms-nis2/nis2-dashboard.png)
 
-Ein zentrales Cockpit, das Ihnen sagt: **Wo stehen Sie mit NIS2 — fertig, in Arbeit, kritisch?**
+Das Dashboard zeigt, wo Sie bei den NIS2-Pflichten stehen und was als Nächstes am meisten bringt.
 
-## Was Sie sehen
+## Der Score
 
-### Compliance-Score (0–100)
-Aggregiert über alle NIS2-Pflichten. Skala:
-- **0–40** — Sie sind nicht NIS2-konform
-- **41–70** — Grundlagen da, signifikante Lücken
-- **71–90** — solide, Feinschliff nötig
-- **91–100** — voll konform
+Hugo rechnet aus Ihren Daten einen Wert von 0 bis 100 %. Acht Bereiche zählen unterschiedlich stark:
 
-### Pflicht-Checkliste
+| Bereich | Gewicht | Erfüllt, wenn |
+|---|---|---|
+| TOMs-Reifegrad | 20 % | anteilig nach umgesetzten Maßnahmen |
+| BSI-Registrierung | 15 % | die Registrierung in Hugo eingetragen ist |
+| Vorfallmeldung vorbereitet | 15 % | ein Vorfall angelegt ist |
+| Schulung der Geschäftsleitung | 15 % | die Schulung nach § 38 BSIG bestanden ist |
+| Lieferketten-Prüfung | 10 % | Hugo Shield verbunden ist |
+| Mitarbeiter-Schulungen | 10 % | anteilig nach bestandenen Schulungen |
+| Verarbeitungsverzeichnis | 10 % | anteilig nach vollständigen Einträgen |
+| Risikoanalyse | 5 % | die Gap-Analyse in Hugo ausgefüllt ist |
 
-Karten für die NIS2-Hauptpflichten:
-- **BSI-Registrierung** — erledigt? Aktenzeichen?
-- **ISMS aufgebaut** — alle Bausteine voll?
-- **GF-Schulung § 38 BSIG** — Geschäftsführung durch?
-- **Vorfall-Meldewege** — Prozesse definiert + getestet?
-- **Lieferkette geprüft** — Lieferanten-Assessments laufend?
-- **Maßnahmen umgesetzt** — Top-10-Risiken adressiert?
+Der Wert misst, was in Hugo erfasst ist. Er sagt nicht, dass Sie das Gesetz erfüllen, und das BSI kennt ihn nicht.
 
-Jede Karte mit Ampel + Klicken Sie auf Detail.
+Mit [Hugo NIS2 Basis](/isms-nis2/nis2-basis/) zählen TOMs, Verarbeitungsverzeichnis und Risikoanalyse nicht mit. Die
+übrigen Gewichte werden hochgerechnet, 100 % bleiben erreichbar.
 
-### Frist-Übersicht
-Alle anstehenden NIS2-Termine:
-- Re-Schulung GF (alle 3 Jahre)
-- BSI-Re-Registrierung (alle 2 Jahre)
-- Pflicht-Audit (jährlich)
-- Lieferanten-Re-Assessments
+## Kacheln und nächste Schritte
 
-### Vorfälle 12 Monate
-Heat-Map der NIS2-Vorfälle. Wenn rot wird: Behörde guckt genauer.
+Jeder Bereich hat eine Kachel mit seinem Stand. Ein Klick öffnet die Seite, auf der Sie weiterarbeiten. Darunter stehen
+die offenen Punkte, sortiert danach, wie viele Prozentpunkte sie bringen.
 
-## Nächste Schritte
+## Fristen, die das Gesetz kennt
 
-Hugo schlägt aktiv die **drei wichtigsten offenen Aufgaben** vor — basierend auf Frist + Aufwand-Schaden-Verhältnis.
+- **Registrierung:** drei Monate ab dem Zeitpunkt, ab dem Sie betroffen sind (§ 33 Abs. 1 BSIG). Eine regelmäßige
+  Neuregistrierung gibt es nicht, Änderungen melden Sie binnen zwei Wochen. Mehr dazu unter
+  [BSI-Registrierung](/isms-nis2/bsi-registrierung/).
+- **Vorfälle:** 24 Stunden, 72 Stunden, ein Monat, siehe [NIS2-Vorfälle](/isms-nis2/nis2-vorfaelle/).
+- **Schulung der Geschäftsleitung:** „regelmäßig“ (§ 38 Abs. 3 BSIG), siehe [GF-Schulung](/isms-nis2/gf-schulung/).
 
-## Tipps
+## Tipp
 
-- **Wöchentlich kurz reinschauen** — dauert 1 Minute, Sie erkennen Entwicklungen.
-- **Pre-Audit-Modus** — Sie können einen Stichtag-Snapshot speichern, der zeigt: „Wie war NIS2-Stand zum Audit-Zeitpunkt?“ Wichtig für Auditoren-Nachweis.
+Schauen Sie nach jeder größeren Änderung hinein, etwa nach einer bestandenen Schulung. Brauchen Sie den Stand eines
+bestimmten Tages als Beleg, drucken Sie die Seite als PDF. Frühere Stände speichert das Dashboard nicht.

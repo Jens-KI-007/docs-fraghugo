@@ -1,47 +1,55 @@
 ---
 title: Schutzbedarf (CIA-Klassifizierung)
-description: Pro Asset die drei Dimensionen Vertraulichkeit, Integrität, Verfügbarkeit einschätzen.
+description: Je Asset Vertraulichkeit, Integrität und Verfügbarkeit in drei Stufen einschätzen, mit Vorschlag aus dem Verarbeitungsverzeichnis.
 ---
 
 ![Schutzbedarf-Matrix](/screenshots/isms-nis2/schutzbedarf.png)
 
-Nicht jedes Asset ist gleich kritisch. Im Schutzbedarf legen Sie fest, **wie stark** ein Asset geschützt werden muss — in drei Dimensionen.
+Nicht jedes Asset ist gleich kritisch. Beim Schutzbedarf legen Sie fest, **wie stark** ein Asset geschützt werden muss,
+getrennt nach drei Schutzzielen.
 
-## Die drei Schutzziele (CIA)
+## Die drei Schutzziele
 
 | Schutzziel | Frage |
 |---|---|
-| **Vertraulichkeit** (Confidentiality) | Wer darf das sehen? Was passiert, wenn Unbefugte es sehen? |
-| **Integrität** (Integrity) | Was passiert, wenn die Daten manipuliert werden? Falsche Zahlen, gefälschte Verträge? |
-| **Verfügbarkeit** (Availability) | Was passiert, wenn das System nicht erreichbar ist? Wie lange darf der Ausfall sein? |
+| **Vertraulichkeit** (C) | Was passiert, wenn Unbefugte es sehen? |
+| **Integrität** (I) | Was passiert, wenn Daten falsch oder manipuliert sind? |
+| **Verfügbarkeit** (A) | Was passiert, wenn es ausfällt, und wie lange geht es ohne? |
 
-## Skala (4 Stufen)
+## Die drei Stufen
 
-Pro Asset, pro Schutzziel:
-- **Normal** — bisschen Ärger, behebbar in Stunden, kein Schaden außerhalb der Firma
-- **Hoch** — spürbarer Schaden (z.B. 50–500k € oder Tagesausfall)
-- **Sehr hoch** — existenzbedrohend (Geschäftsverlust, Reputationsschaden)
-- **Maximal** — Gefahr für Leib und Leben (z.B. medizinische Geräte)
+Hugo verwendet die drei Schutzbedarfskategorien aus dem BSI-Standard 200-2:
 
-## Wie pflegen
+- **Normal:** Die Schäden sind begrenzt und überschaubar.
+- **Hoch:** Die Schäden können beträchtlich sein.
+- **Sehr hoch:** Die Schäden können ein existenzbedrohendes Ausmaß erreichen.
 
-In der Übersicht sehen Sie eine Matrix: Assets in Zeilen, CIA-Stufen in Spalten. Sie klicken Felder an und stufen ein.
+Wo bei Ihnen „beträchtlich“ beginnt, legen Sie selbst fest. Schreiben Sie die Grenze einmal auf, etwa als Betrag und als
+Ausfalldauer, damit alle nach demselben Maßstab einstufen.
 
-Hugo schlägt Default-Werte vor — z.B. „Patientendaten“ sind by-default sehr hoch in V + I + A. Sie können überschreiben.
+## So stufen Sie ein
 
-## Aggregations-Regel
+Sie setzen die drei Werte im [Asset-Register](/isms-nis2/asset-register/), wenn Sie ein Asset anlegen oder bearbeiten.
+Die Seite **Schutzbedarfs-Analyse** zeigt alle Assets mit ihren Stufen und der Begründung.
 
-Hugo wendet die **Maximums-Regel** an: Das Asset bekommt insgesamt den Maximalwert der drei Dimensionen. Also „Hoch in V, Normal in I+A“ → Asset insgesamt „Hoch“.
+## Vorschlag aus dem Verarbeitungsverzeichnis
 
-Alternativ: **Kumulations-Effekt** — wenn viele „Normal“-Werte zusammenkommen, kann das Gesamt-Risiko trotzdem „Hoch“ werden.
+Ist ein Asset mindestens einer Verarbeitung zugeordnet, vergleicht Hugo die Einstufung mit diesen drei Regeln:
 
-## Was passiert mit dem Schutzbedarf?
+- Die Verarbeitung enthält **besondere Kategorien nach Art. 9 DSGVO**, etwa Gesundheitsdaten: Vertraulichkeit mindestens hoch.
+- Daten gehen in ein **Drittland**: Vertraulichkeit mindestens hoch.
+- Das Asset ist ein **externer Dienstleister**: Verfügbarkeit mindestens hoch.
 
-- **Risiko-Register** — Hugo schlägt für hoch-eingestufte Assets automatisch Risiko-Analysen vor.
-- **Maßnahmen-Auswahl** — pro Schutzbedarf gibt's Standard-Maßnahmen (z.B. „sehr hoch in C“ → Verschlüsselung Pflicht, Zugriff strikt protokolliert).
-- **Notfall-Planung** — Assets mit hoher A-Anforderung kommen in den Wiederanlauf-Plan.
+Nutzen mehrere Verarbeitungen dasselbe Asset, zählt der höchste Wert (Maximum-Prinzip). Mit **Vorschlag übernehmen**
+speichern Sie Stufe und Begründung. Steht in der Zeile „Keine VVT-Verknüpfung“, ordnen Sie dem Asset im Register zuerst
+eine Verarbeitung zu.
+
+## Wie es weitergeht
+
+Mit dem Schutzbedarf wissen Sie, welche Assets Sie im [Risiko-Register](/isms-nis2/risiko-register/) zuerst betrachten.
+Risiken und Maßnahmen legen Sie dort selbst an, Hugo erzeugt sie nicht aus der Einstufung.
 
 ## Tipps
 
-- **Nicht inflationär hochstufen** — wenn alles „sehr hoch“ ist, ist nichts wirklich kritisch und Sie können nicht priorisieren.
-- **Geschäftsführung muss zustimmen** — sehr-hoch-eingestufte Assets brauchen Budget für Schutzmaßnahmen. Lieber GF früh einbinden.
+- **Stufen Sie nicht alles hoch ein.** Sonst sagt die Liste nicht mehr, wo Sie anfangen sollen.
+- **Sprechen Sie „sehr hoch“ mit der Geschäftsführung ab.** Diese Assets brauchen Budget.

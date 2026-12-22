@@ -1,6 +1,6 @@
 ---
 title: BSI-Registrierung
-description: Pflicht-Anmeldung bei BSI nach NIS2 — wer, wann, wie. Mit Daten-Vorbefüllung aus Ihrem Profil.
+description: Registrierung nach § 33 BSIG in sechs Schritten, mit Ihren Firmendaten zum Kopieren.
 ---
 
 ![BSI-Registrierungs-Wizard](/screenshots/isms-nis2/bsi-registrierung.png)
@@ -39,22 +39,19 @@ Meldungen. Planen Sie deren Erreichbarkeit ein: Die Frist für die frühe Erstme
 § 32 Abs. 1 Nr. 1 BSIG beträgt 24 Stunden ab Kenntniserlangung, auch am Wochenende.
 
 :::note[Kein eigenes IT-Team?]
-Zu den Pflichtangaben gehört auch der **IT-Dienstleister mit Zugriff**. NIS2 verlangt, dass die technischen Schutzmaßnahmen tatsächlich betrieben werden — nicht nur dokumentiert. Unternehmen ohne eigene IT-Abteilung decken das über eine [externe IT-Abteilung als Service](https://www.kjello.de/externe-it-abteilung) ab.
+NIS2 verlangt, dass die technischen Schutzmaßnahmen tatsächlich betrieben werden — nicht nur dokumentiert. Unternehmen ohne eigene IT-Abteilung decken das über eine [externe IT-Abteilung als Service](https://www.kjello.de/externe-it-abteilung) ab.
 :::
 
 ## So gehen Sie vor
 
-### Schritt 1: Daten zusammen
-Wizard öffnen → „Daten prüfen“. Hugo füllt aus Ihrem [Firmenprofil](/erste-schritte/einstellungen/) + [Asset-Register](/isms-nis2/asset-register/) so viel wie möglich vor.
+Die Seite **BSI-Registrierung** führt in sechs Schritten durch das Portal des Bundesamts. Eingeben und absenden müssen
+Sie dort selbst, Hugo übermittelt nichts.
 
-### Schritt 2: Ergänzen
-Fehlende Felder ausfüllen — typisch 5–10 Felder, alles andere ist aus Ihrem Profil.
+### Schritt 1: Betroffenheit bestätigen
+Wählen Sie Sektor und Einrichtungsklasse.
 
-### Schritt 3: PDF erzeugen
-Hugo erzeugt das Anmeldungsformular im BSI-vorgegebenen Format als PDF.
-
-### Schritt 4: Beim Bundesamt einreichen
-**Online-Portal**: https://portal.bsi.bund.de — Anmeldung mit ELSTER-Organisationszertifikat, dann die NIS-2-Registrierung im Portal abschließen. Offizielle Schritt-für-Schritt-Anleitung: https://www.bsi.bund.de/dok/anleitung-portal-registrierung
+### Schritt 2: Konto im BSI-Portal anlegen
+**Online-Portal**: https://portal.bsi.bund.de — Anmeldung mit ELSTER-Organisationszertifikat. Offizielle Schritt-für-Schritt-Anleitung: https://www.bsi.bund.de/dok/anleitung-portal-registrierung
 
 :::note[Das Organisationszertifikat braucht Vorlauf]
 Das ELSTER-Organisationszertifikat beantragen Sie über „Mein Unternehmenskonto“. Der
@@ -63,11 +60,19 @@ anfängt, wenn die Registrierung abgeschickt werden soll, verliert eine Woche. D
 die Stelle, an der die meisten hängenbleiben — nicht das Formular.
 :::
 
-Nach der Einreichung erscheint das Feld für das Aktenzeichen. Tragen Sie es ein, damit
-sich der Status nachverfolgen lässt.
+### Schritt 3: Unternehmensdaten eingeben
+Hugo zeigt die Angaben aus Ihrem [Firmenprofil](/erste-schritte/einstellungen/). Kopieren Sie jedes Feld einzeln in das
+Portal. Fehlt etwas, ergänzen Sie es zuerst im Firmenprofil.
 
-### Schritt 5: Bestätigung speichern
-BSI schickt schriftliche Bestätigung. PDF hochladen, fertig.
+### Schritt 4: Kontaktstelle benennen
+Tragen Sie ein, wen das BSI bei einem Vorfall erreicht, und übernehmen Sie die Angaben ins Portal.
+
+### Schritt 5: Registrierung absenden
+Prüfen Sie die Angaben im Portal und senden Sie ab. Die Bestätigung kommt per E-Mail.
+
+### Schritt 6: Bestätigung dokumentieren
+Laden Sie die Bestätigung als PDF oder Bild hoch. Danach gilt die Registrierung in Hugo als erledigt und zählt im
+[NIS2-Dashboard](/isms-nis2/nis2-dashboard/).
 
 ## Änderungen melden
 

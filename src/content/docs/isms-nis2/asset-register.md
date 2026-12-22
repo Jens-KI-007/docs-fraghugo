@@ -1,52 +1,56 @@
 ---
 title: Asset-Register
-description: Alle Werte, die Sie schützen müssen — Hardware, Software, Daten, Prozesse, Menschen.
+description: Alle Werte, die Sie schützen müssen, in acht Kategorien, mit Vorschlägen aus Ihrem Verarbeitungsverzeichnis.
 ---
 
 ![Asset-Register Liste](/screenshots/isms-nis2/asset-register.png)
 
-Bevor Sie schützen können, müssen Sie wissen WAS. Das Asset-Register ist die Grundlage des ganzen ISMS — alles andere baut darauf auf.
+Bevor Sie etwas schützen können, müssen Sie wissen, was Sie haben. Schutzbedarf, Risiken und die
+Anwendbarkeitserklärung bauen auf diesem Register auf.
 
-## Asset-Kategorien
+## Die acht Kategorien
 
-Hugo unterscheidet 6 Klassen:
-
-1. **Hardware** — Server, Laptops, Drucker, IoT-Geräte, Netzwerk-Komponenten
-2. **Software** — Anwendungen, Betriebssysteme, Datenbanken, Cloud-Dienste
-3. **Information** — Datenbestände (Kundenstamm, Produktionsdaten, Verträge, Source-Code)
-4. **Personen** — kritische Rollen (Geschäftsführer, IT-Admin, Hauptkundenbetreuer)
-5. **Prozesse** — kritische Geschäftsprozesse (Bestellung, Auslieferung, Rechnungsstellung)
-6. **Sonstiges** — alles was nicht passt (Strom, Klima, physisches Gebäude)
+| Kategorie | Beispiele |
+|---|---|
+| **System** | Server, Laptops, Netzwerkgeräte |
+| **Software** | Warenwirtschaft, Zeiterfassung, Betriebssysteme |
+| **Personenbez. Daten** | Kundenstamm, Personalakten |
+| **Prozess** | Bestellung, Auslieferung, Rechnungsstellung |
+| **Standort** | Büro, Lager, Serverraum |
+| **Dokument** | Verträge, Konstruktionszeichnungen |
+| **Cloud** | Microsoft 365, Cloud-Speicher |
+| **Externer Dienstleister** | IT-Systemhaus, Lohnbüro |
 
 ## Asset anlegen
 
-Klicken Sie „+ Asset“. Pro Asset geben Sie an:
-- Name
-- Klasse
-- Kategorie (innerhalb der Klasse, z.B. „Laptop“ / „Server“ / „VM“)
-- Verantwortlicher (Mitarbeiter, der dafür zuständig ist)
-- Standort (physisch oder logisch)
-- Schutzbedarf — wird im [nächsten Baustein](/isms-nis2/schutzbedarf/) festgelegt
-- Verknüpfte Risiken / Maßnahmen (kommen später automatisch)
+Öffnen Sie das Asset-Register und legen Sie ein Asset an. Sie geben an:
 
-## Auto-Erkennung
+- **Name** und **Kategorie** (Pflicht)
+- **Beschreibung** und **verantwortliche Abteilung**
+- den **Schutzbedarf** für Vertraulichkeit, Integrität und Verfügbarkeit, siehe [Schutzbedarf](/isms-nis2/schutzbedarf/)
+- unter **Verarbeitungen, die dieses Asset nutzen** die passenden Einträge aus Ihrem
+  [Verarbeitungsverzeichnis](/datenschutz/vvt/). Aus dieser Zuordnung leitet Hugo den Vorschlag zum Schutzbedarf ab.
 
-Hugo kann **Microsoft-365-Sync** machen → alle Endgeräte + Lizenzen + User werden automatisch als Assets angelegt (Sie müssen nur einmalig OAuth-Zugriff geben). Spart Tage.
+## Vorschläge aus dem Verarbeitungsverzeichnis
 
-Ebenfalls möglich: Cloud-Konten (AWS, Azure, GCP), Netzwerk-Scan, CMDB-Import.
+Mit **Aus VVT vorschlagen lassen** liest Hugo die Empfänger aus Ihrem Verarbeitungsverzeichnis und schlägt sie als
+Assets vor. Übernehmen Sie einen Vorschlag, ist das Asset gleich den Verarbeitungen zugeordnet, in denen es vorkommt.
+
+Geräte, Netzwerke und Cloud-Konten liest Hugo nicht automatisch ein. Eine vorhandene Inventarliste können Sie am Ende
+der Seite als Dokument ablegen.
 
 :::note[Assets nicht nur erfassen, sondern betreiben]
-Das Register hält Ihre Hardware, Software und Lizenzen fest. Das laufende **Betreiben** dieser Geräte — Updates, Austausch, Lizenz-Pflege — übernimmt bei Unternehmen ohne eigene IT ein Managed-IT-Dienstleister wie [kjello](https://www.kjello.de/funktionen/geraete-management).
+Das Register hält Ihre Hardware, Software und Dienste fest. Das laufende **Betreiben** dieser Geräte (Updates,
+Austausch, Lizenzpflege) übernimmt bei Unternehmen ohne eigene IT ein Managed-IT-Dienstleister wie
+[kjello](https://www.kjello.de/funktionen/geraete-management).
 :::
 
-## Filter / Sichten
+## Liste ausgeben
 
-- **Kritische Assets** — Schutzbedarf hoch
-- **Veraltete Verantwortlichkeit** — letzter Review > 12 Monate
-- **Off-Boarding-Lücken** — User nicht mehr im Unternehmen, aber Asset noch zugewiesen
+Unter [Berichte](/isms-nis2/isms-reports/) laden Sie das Inventar als CSV-Datei herunter.
 
 ## Tipps
 
-- **Nicht alles aufnehmen** — der Bürostuhl ist kein Asset im ISMS-Sinne. Faustregel: Was Sicherheitsbedeutung hat.
-- **Mit Verantwortlichen sprechen** — Sie als Compliance-Officer kennen nicht alle Systeme. IT-Admin, HR, Buchhaltung müssen je ihre Assets bestätigen.
-- **Granularität**: „Alle Bürorechner“ als ein Asset reicht — nicht jeden einzeln aufnehmen, sondern als Klasse mit Stückzahl.
+- **Nicht alles aufnehmen.** Der Bürostuhl gehört nicht hinein. Maßstab ist, ob ein Ausfall oder ein Datenabfluss Folgen hätte.
+- **Fragen Sie die Abteilungen.** IT, Personal und Buchhaltung kennen Systeme, die in keiner Liste stehen.
+- **Fassen Sie zusammen.** „Alle Bürorechner“ als ein Asset genügt meist.
