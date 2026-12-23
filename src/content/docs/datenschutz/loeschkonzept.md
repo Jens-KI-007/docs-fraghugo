@@ -33,7 +33,8 @@ Sie können pro Eintrag aktivieren: **„Mich erinnern wenn fällig“**. Dann b
 |---|---|---|
 | Lohnabrechnungen | 6 Jahre | § 41 EStG |
 | Geschäftsbriefe | 6 Jahre | § 257 HGB |
-| Buchungsbelege | 10 Jahre | § 147 AO |
+| Buchungsbelege | 8 Jahre | § 147 AO |
+| Jahresabschlüsse und Bücher | 10 Jahre | § 147 AO |
 | Bewerbungen (abgelehnt) | 6 Monate | AGG § 15 |
 | Bewerbungen (eingestellt) | gesamte Beschäftigung + 3 Jahre | BGB § 195 |
 | Kundenstammdaten (kein Vertrag) | 3 Jahre nach letztem Kontakt | BGB § 195 |
