@@ -22,17 +22,33 @@ Zu jeder eigenen Richtlinie gehören Titel, Stand (Entwurf, In Kraft oder Archiv
 
 ## Bestätigung durch die Mitarbeitenden
 
-Mit **Sign-Off an alle Mitarbeiter senden** bekommt jede Person mit hinterlegter E-Mail-Adresse einen eigenen Link. Sie
-liest die Richtlinie und bestätigt sie, ein Konto braucht sie dafür nicht.
+Mit **Zur Bestätigung an alle schicken** bekommt jede Person mit hinterlegter E-Mail-Adresse einen eigenen Link. Sie
+liest die Richtlinie und bestätigt den Empfang, ein Konto braucht sie dafür nicht. Auf der Seite steht zum Beispiel:
+„Ich habe die Richtlinie ‚Passwörter‘, Fassung 1.0, gültig ab 01.02.2027, erhalten.“
+
+Den Satz „gelesen und verstanden“ verlangt Hugo nicht. Eine vorformulierte Bestätigung dieser Art kann unwirksam sein
+(§ 309 Nr. 12 BGB). Ob jemand die Regeln verstanden hat, zeigen eher eine Schulung und ein kurzes Quiz.
 
 An der Richtlinie sehen Sie danach, wie viele bestätigt haben. Klappen Sie die Zeile auf, steht dort je Person, ob und
 wann sie bestätigt hat, ob die Bestätigung noch offen oder der Link abgelaufen ist.
 
+Klicken Sie später noch einmal auf den Knopf, schreibt Hugo nur Personen an, die für diese Fassung noch keinen Link haben
+oder deren Link abgelaufen ist. Ein abgelaufener Link gilt danach wieder.
+
 ## Neue Fassung
 
-Ändern Sie eine Richtlinie, erhöhen Sie die Fassung. Hugo bewahrt den alten Wortlaut nicht auf. Müssen Sie später
-nachweisen, was an einem bestimmten Tag galt, legen Sie die alte Fassung vorher als Dokument ab. Schicken Sie die neue
-Fassung danach wieder zur Bestätigung.
+Ändern Sie eine Richtlinie, erhöhen Sie die **Fassung** und schicken Sie sie erneut zur Bestätigung. Alle bekommen dann
+einen neuen Link, auch wer die alte Fassung schon bestätigt hat. Gezählt werden nur Bestätigungen der gültigen Fassung.
+
+Hugo bewahrt den Wortlaut jeder Fassung auf, die Sie verschickt haben. Unter den Bestätigungen finden Sie die früheren
+Fassungen mit Text und Prüfsumme und sehen, wer welche wann bestätigt hat. Alte Links zeigen weiter den alten Text und
+weisen auf die neuere Fassung hin.
+
+Was Hugo nicht übernimmt:
+
+- Eine Fassung, die Sie nie verschickt haben, hebt Hugo nicht auf.
+- Ändern Sie nur den Text und lassen die Fassung stehen, wird niemand ein zweites Mal angeschrieben. Wer seinen Link schon
+  hat, sieht dort weiter den alten Text. Bei Tippfehlern ist das richtig, bei neuen Regeln tragen Sie eine neue Fassung ein.
 
 ## Tipps
 
