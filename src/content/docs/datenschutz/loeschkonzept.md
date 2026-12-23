@@ -12,7 +12,7 @@ Daten dürfen nicht ewig liegen bleiben (Art. 5 Abs. 1 e DSGVO: Speicherbegrenzu
 Die Tabelle hat eine Zeile pro **Datenkategorie**:
 
 - **Datenkategorie** — z.B. „Bewerbungsunterlagen abgelehnter Kandidaten“
-- **Rechtsgrundlage Aufbewahrung** — z.B. AGG § 15 (6 Monate)
+- **Rechtsgrundlage Aufbewahrung** — z.B. AGG § 15 (8 Monate)
 - **Aufbewahrungsfrist** — die Zahl in Monaten/Jahren
 - **Trigger** — wann startet die Frist (Vertragsende, Geschäftsbeziehung-Ende, letzter Kontakt)
 - **Löschmethode** — manuell (Datev), automatisch (CRM-Skript), shreddert (Papier)
@@ -25,7 +25,7 @@ Klicken Sie „Aus Vorlage befüllen“. Hugo schlägt rund **80 Standard-Datenk
 
 ## Automatische Lösch-Erinnerung
 
-Sie können pro Eintrag aktivieren: **„Mich erinnern wenn fällig“**. Dann bekommen Sie z.B. „10 Bewerbungen sind seit über 6 Monaten gespeichert, jetzt löschen?“.
+Sie können pro Eintrag aktivieren: **„Mich erinnern wenn fällig“**. Dann bekommen Sie z.B. „10 Bewerbungen sind seit über 8 Monaten gespeichert, jetzt löschen?“.
 
 ## Beispiele
 
@@ -35,7 +35,7 @@ Sie können pro Eintrag aktivieren: **„Mich erinnern wenn fällig“**. Dann b
 | Geschäftsbriefe | 6 Jahre | § 257 HGB |
 | Buchungsbelege | 8 Jahre | § 147 AO |
 | Jahresabschlüsse und Bücher | 10 Jahre | § 147 AO |
-| Bewerbungen (abgelehnt) | 6 Monate | AGG § 15 |
+| Bewerbungen (abgelehnt) | 8 Monate | AGG § 15 |
 | Bewerbungen (eingestellt) | gesamte Beschäftigung + 3 Jahre | BGB § 195 |
 | Kundenstammdaten (kein Vertrag) | 3 Jahre nach letztem Kontakt | BGB § 195 |
 | Newsletter-Abonnenten (abgemeldet) | sofort | DSGVO Art. 17 |
