@@ -10,13 +10,13 @@ npm run dev    # http://localhost:4321
 npm run build  # → dist/
 ```
 
-## Deployment auf Cloudflare Pages
+## Live gehen
 
-1. Cloudflare Pages → **Create project** → **Connect to Git** (oder Direct Upload des `dist/`-Ordners)
-2. **Build command:** `npm run build`
-3. **Build output directory:** `dist`
-4. **Node version:** 20+
-5. **Custom domain:** `docs.fraghugo.de` → CNAME auf das Pages-Projekt
+Commit auf `main` pushen, mehr nicht. Der Zug auf hetzner-hugo (`/opt/sites/zug.sh docs`, alle 15 Minuten) baut den neuen Stand, prüft die Seitenzahl
+(mindestens 120) und veröffentlicht ihn im Pages-Projekt `fraghugo-docs`. Ein roter Bau lässt die vorige Fassung online und meldet sich im Wächter-Ausgang.
+Von Hand per `wrangler` ist nicht mehr nötig. Stand nachsehen: `ssh hetzner-hugo cat /opt/sites/state/docs.json`.
+
+`public/llms.txt` entsteht bei jedem Bau neu (`scripts/llms-txt.mjs`).
 
 ## Struktur
 
