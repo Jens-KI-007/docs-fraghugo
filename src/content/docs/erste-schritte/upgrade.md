@@ -10,11 +10,25 @@ description: Wie Sie auf einen höheren Plan wechseln, was im Preis enthalten is
 1. Über **Einstellungen → Abrechnung → Plan ändern** oder direkt die Seite [/upgrade](https://app.fraghugo.de/upgrade) öffnen.
 2. Pro Bereich (Datenschutz, Website, Lieferkette) sehen Sie die verfügbaren Tarife mit Featureliste.
 3. **Plan wählen** → Stripe-Checkout öffnet sich → Bezahlmethode angeben → fertig.
-4. Plan ist sofort aktiv. Bei Upgrades wird anteilig abgerechnet, bei Downgrade gilt der neue Preis ab nächster Periode.
+4. Der Tarif ist sofort aktiv.
+
+## Wenn Sie schon einen Tarif gebucht haben
+
+Öffnen Sie dieselbe Seite und wählen Sie den anderen Tarif. Ihr laufendes Abo wird umgestellt, ein zweites entsteht nicht.
+Vor dem Wechsel sehen Sie bei Stripe, was heute fällig ist und was Sie künftig zahlen. Erst mit Ihrer Bestätigung gilt der Wechsel.
+Beim Datenschutz entfällt dieser Schritt: Dort gilt der größere Tarif mit dem Klick, der neue Preis ab der nächsten Rechnung.
+
+| Bereich | Größerer Tarif | Kleinerer Tarif |
+|---|---|---|
+| Website, Lieferkette, Hugo NIS2, Hugo Hersteller | sofort, die Differenz wird anteilig berechnet | zum Ende des bezahlten Zeitraums |
+| Datenschutz | sofort, neuer Preis ab der nächsten Rechnung | nicht über die Kaufseite, schreiben Sie an hallo@fraghugo.de |
+| Hugo ISMS, Schulungen, Arbeitsschutz | sofort, die Differenz wird anteilig berechnet; mehr Plätze ebenso | nicht über die Kaufseite, schreiben Sie an hallo@fraghugo.de |
+
+Von monatlich auf jährlich wechseln Sie bei Website, Lieferkette, Hugo NIS2 und Hugo Hersteller genauso: Zahlweise umstellen, Tarif wählen, bestätigen.
 
 ## Preise (Stand 2026)
 
-**Datenschutz-Suite** (immer monatlich, jederzeit kündbar):
+**Datenschutz-Suite** (24 Monate Mindestlaufzeit, jährliche Zahlung möglich):
 - Lite — 79 €
 - Standard — 149 €
 - Pro — 299 €

@@ -47,8 +47,9 @@ Alle Preise **netto**. Bei B2B-Kunden mit gültiger USt-ID innerhalb EU: Reverse
 
 ## Up-/Downgrade
 
-- **Upgrade** sofort wirksam, anteilig im laufenden Monat berechnet
-- **Downgrade** ab nächster Abrechnungsperiode
+- **Größerer Tarif:** sofort wirksam, die Differenz wird anteilig berechnet. Beim Datenschutz gilt der neue Preis erst ab der nächsten Rechnung.
+- **Kleinerer Tarif:** ab der nächsten Abrechnungsperiode. Während einer Mindestlaufzeit (Datenschutz, ISMS, Schulungen, Arbeitsschutz) geht das nicht über die Kaufseite, schreiben Sie uns an hallo@fraghugo.de.
+- Ihr Abo wird umgestellt, ein zweites entsteht nicht. Schritt für Schritt: [Tarif wechseln](/erste-schritte/upgrade/)
 - Pro Bereich (Datenschutz, Website, Lieferkette) unabhängig wechselbar
 
 ## Kündigung
