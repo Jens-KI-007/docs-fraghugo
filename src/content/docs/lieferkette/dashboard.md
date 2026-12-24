@@ -24,6 +24,10 @@ Pro Lieferant:
 - **Zertifikate-Status** — gültig / abgelaufen
 - **Letztes Vorkommnis** — Datenpanne beim Lieferant gemeldet? Risiko-Score steigt sofort.
 
+## Wenn ein Zulieferer sein Konto löscht
+
+Der Eintrag bleibt in Ihrer Liste und trägt den Status **Konto gelöscht**. Sie sehen weiter den Firmennamen, das letzte Ergebnis, das er mit Ihnen geteilt hatte, und den hinterlegten AV-Vertrag. Ansprechpartner und Antworten sind gelöscht. Der Eintrag zählt nicht mehr zu Ihren gebuchten Zulieferern. Brauchen Sie den Nachweis nicht mehr, entfernen Sie ihn über den Papierkorb.
+
 ## Aktionen
 
 Klicken Sie auf einen Lieferanten →
