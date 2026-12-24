@@ -41,7 +41,9 @@ Haben Sie schon Unterlagen — Verträge mit Dienstleistern, Richtlinien, ein al
 
 ## Einreichen
 
-Haben Sie alle Abschnitte abgeschlossen, reichen Sie die Bestandsaufnahme ein. Danach wertet die App Ihre Antworten aus — das dauert meist nur wenige Minuten — und Ihr Datenschutzbeauftragter bekommt sie zur Prüfung.
+Ist in einem Abschnitt keine Pflichtfrage mehr offen, schließen Sie ihn mit **Weiter** ab. Unter der Liste der Abschnitte steht, was noch fehlt. Passt eine Frage nicht oder wissen Sie die Antwort nicht, wählen Sie **Bei uns nicht geklärt**, auch das zählt als Antwort.
+
+Sind alle Abschnitte beantwortet, klicken Sie auf **Abschließen und an Ihren Datenschutzbeauftragten senden** (im Tarif Lite: **Abschließen und auswerten**). Damit bestätigen Sie, dass die Antworten so stimmen, danach können Sie sie nur noch lesen. Dann wertet die App Ihre Antworten aus — das dauert meist nur wenige Minuten — und Ihr Datenschutzbeauftragter bekommt sie zur Prüfung.
 
 Hat er eine Rückfrage, gibt er die Bestandsaufnahme mit seiner Frage an Sie zurück. Sie beantworten sie und reichen erneut ein.
 
