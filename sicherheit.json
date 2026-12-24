@@ -1,0 +1,15 @@
+{
+  "app": "docs-fraghugo",
+  "daten": "keine",
+  "fragen": {
+    "anmeldung": {
+      "entfaellt": "Öffentliches Hilfe-Center, reine statische Seiten ohne Formular, Schnittstelle oder Datenbank"
+    },
+    "trennung": {
+      "entfaellt": "Keine Nutzer und keine Kundendaten, alle Besucher sehen dieselben Seiten"
+    },
+    "rechte": {
+      "entfaellt": "Keine Rollen, Inhalte ändern sich nur über das Repo"
+    }
+  }
+}

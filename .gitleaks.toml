@@ -1,0 +1,9 @@
+# Ausnahmen für das Sicherheits-Tor (SG-B8). Genau und mit Grund, nie ein ganzer Ordner mit eigenem Code.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Platzhalter in der Anleitung zur Programmierschnittstelle, kein Schlüssel"
+condition = "AND"
+paths = ['''^src/content/docs/website-it-sicherheit/api-zugang\.md$''']
+regexes = ['''YOUR_TOKEN''']

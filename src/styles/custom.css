@@ -2309,4 +2309,8 @@ main:has(.fh-hero) .content-panel .sl-container {
 @media (min-width: 72rem) {
   .right-sidebar-container { container-type: inline-size; }
   .right-sidebar { width: 100cqw; }
+  /* Starlight ab 0.39 gibt der rechten Leiste unter 1400 px immer die volle Breite, der Text verliert bis zu 120 px.
+     Hier gilt weiter die frühere Aufteilung: Beide geben gleich viel ab. */
+  [data-has-sidebar][data-has-toc] .main-pane { width: calc(var(--sl-content-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2); }
+  .right-sidebar-container { width: calc(var(--sl-sidebar-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2); }
 }
