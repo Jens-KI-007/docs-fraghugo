@@ -53,6 +53,13 @@ Unter **Meine Dokumente** schicken Sie ein erstelltes Dokument mit **E-Sign anfo
 
 Das ist eine Unterschrift in **Textform nach § 126b BGB**. Sie reicht für Verpflichtungserklärungen, Richtlinien-Bestätigungen und die meisten Verträge ohne Formvorschrift. Eine qualifizierte elektronische Signatur (QES) bietet Hugo nicht. Wo das Gesetz Schriftform verlangt, brauchen Sie einen QES-Dienst oder eine Unterschrift auf Papier.
 
+## Hochgeladene Dateien bestätigen lassen
+
+Geben Sie Mitarbeitenden eine eigene Word- oder PDF-Datei zur Bestätigung frei, hält Hugo beim Bestätigen Dateiname, Größe und
+SHA-256-Prüfsumme der Datei fest. Die Angaben stehen im Nachweis-PDF und in der CSV-Liste. So können Sie später zeigen, welche
+Fassung der Datei die Person bestätigt hat. Heben Sie die Datei dafür auf: Hugo speichert die Prüfsumme, keine zweite Kopie.
+Bei Bestätigungen vor dem 24. Dezember 2026 fehlt die Prüfsumme.
+
 ## Eigene Vorlagen
 
 „+ Neue Vorlage“ oben rechts — Sie können eigene Templates speichern, mit Variablen (z.B. `{{firma}}`, `{{datum}}`, `{{mitarbeitername}}`).
