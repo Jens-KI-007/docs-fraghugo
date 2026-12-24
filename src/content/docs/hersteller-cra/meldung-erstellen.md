@@ -95,7 +95,8 @@ Produkte überwiegend getroffen werden (Art. 14 Abs. 7 UAbs. 2) — nicht der Ha
 Lässt sich das nicht bestimmen, zählt der Standort mit den meisten Beschäftigten in der Union.
 
 Für Deutschland ist das **CERT-Bund beim Bundesamt für Sicherheit in der Informationstechnik**
-(ENISA, „List of CSIRTs designated as coordinators“, Stand 4. September 2026).
+(ENISA, „List of CSIRTs designated as coordinators“, abgerufen am 24. Dezember 2026).
+Die Aufgabe steht seit dem 26. November 2026 auch im deutschen Gesetz (§ 5 Abs. 3 Satz 2 Nr. 6 BSIG).
 
 Haben Sie keine Hauptniederlassung in der Union, gilt eine Rangfolge: Land des Bevollmächtigten,
 sonst des Einführers, sonst des Händlers, sonst das Land mit den meisten Nutzern
@@ -139,30 +140,42 @@ aus dem CRA.
 
 ### Die Felder der Meldeplattform
 
-Das Formular der Meldeplattform ist feiner gegliedert als der Verordnungstext. Diese Felder sind
-dort **ab der Frühwarnung** Pflicht:
+Das Formular der Meldeplattform ist feiner gegliedert als der Verordnungstext. Hugo führt dieselben
+Felder und zeigt je Stufe, was fehlt. Pflicht sind auf der Plattform:
 
-| Feld | Gilt für |
-|---|---|
-| Notification Type (Schwachstelle oder Vorfall) | beide |
-| Title (max. 255 Zeichen) | beide |
-| Summary (max. 4.000 Zeichen) | beide |
-| Manufacturer Name | beide — wird von der Plattform gesetzt |
-| Member States Where Product Available | beide, soweit einschlägig |
-| Product Name, Product Version | beide |
-| Date/Time Vulnerability Detected | nur Schwachstelle |
-| Incident Suspected of Unlawful/Malicious Acts | nur Vorfall |
-| Date/Time Incident Detected | nur Vorfall |
+| Ab | Feld | Gilt für |
+|---|---|---|
+| **Frühwarnung** | Art der Meldung, Titel (255 Zeichen), Zusammenfassung (4.000 Zeichen) | beide |
+| | Hersteller, Produktname, betroffene Version | beide |
+| | Mitgliedstaaten, in denen das Produkt verfügbar ist | beide |
+| | Zeitpunkt, zu dem Sie Kenntnis erlangt haben | beide |
+| | Verdacht auf rechtswidrige oder böswillige Handlung; bei „Ja“ mit Beschreibung | Vorfall |
+| **Meldung (72 Stunden)** | allgemeine Angaben zur Schwachstelle und ihrer Ausnutzung | Schwachstelle |
+| | Art des Vorfalls und erste Bewertung | Vorfall |
+| **Abschlussbericht** | ergriffene Maßnahmen und Maßnahmen für Nutzer | beide |
+| | Schweregrad und Auswirkungen | beide |
+| | Abhilfe verfügbar seit, Angaben zum Sicherheitsupdate; zum Angreifer, soweit bekannt | Schwachstelle |
+| | laufende Gegenmaßnahmen, Bedrohungsart oder Ursache | Vorfall |
 
-Alles Ausführliche — Beschreibung von Schwere und Auswirkung, Ursache, Angaben zum Akteur,
-ergriffene Maßnahmen — ist auf der Plattform erst zum Abschlussbericht Pflicht. Optional und von
-Anfang an nützlich sind CVE- und EUVD-Kennung, Angriffsvektor, betroffene Komponente sowie der
-Hinweis, dass eine Gegenmaßnahme in Kürze zu erwarten ist.
+Freiwillig und früh nützlich sind CVE- und EUVD-Kennung, betroffene Komponente und der Hinweis, dass
+eine Gegenmaßnahme in Kürze zu erwarten ist. Die Plattform führt diese Felder nur im Reiter **Early
+Warning**. Hugo fragt sie erst in der zweiten Stufe ab, damit die erste kurz bleibt, und schreibt
+den Reiter dazu. Nachtragen können Sie dort, bis der Abschlussbericht abgegeben ist.
+
+Was Sie in einer Stufe eintragen, übernimmt Hugo in die nächste.
 
 :::caution[Wenn beide Listen auseinandergehen, gilt die Verordnung]
-Die Feldliste stammt aus dem Glossar der ENISA zur Meldeplattform (Stand August 2026), nicht aus
-einem Rechtsakt. Sie kann sich ändern. Was Art. 14 für eine Stufe verlangt, schulden Sie auch
-dann, wenn das Formular das Feld an dieser Stelle noch als optional führt.
+Die Feldliste stammt aus dem Glossar der ENISA zur Meldeplattform (Version 1.8 vom 21. Dezember 2026),
+nicht aus einem Rechtsakt. Sie kann sich ändern. Was Art. 14 für eine Stufe verlangt, schulden Sie auch
+dann, wenn das Formular das Feld an dieser Stelle noch als optional führt. Das gilt vor allem für
+bereits ergriffene Maßnahmen in der 72-Stunden-Meldung.
+:::
+
+:::note[Die Uhr der Plattform rechnet anders]
+Die Meldeplattform zeigt die 72-Stunden-Meldung derzeit 48 Stunden nach Abgabe der Frühwarnung als
+fällig an und kann sie deshalb zu früh als überfällig melden. Beim Abschlussbericht zu einer
+Schwachstelle zählt sie gar nicht mit (ENISA, FAQ Nr. 26, Stand Dezember 2026). Hugo rechnet nach
+Art. 14, also ab Kenntnis und ab Verfügbarkeit der Abhilfe.
 :::
 
 ## Die Sensibilitätseinschätzung
@@ -180,6 +193,11 @@ halten** (Art. 14 Abs. 2 lit. b, Abs. 4 lit. b). Denn:
 
 Wer den Patch noch nicht ausgerollt hat, hat hier seinen einzigen Hebel. Der Assistent erinnert
 daran und übernimmt den Text in den Export.
+
+Für eine aktiv ausgenutzte Schwachstelle gibt es darüber hinaus die **besonderen Ausnahmeumstände**
+(Art. 16 Abs. 2 UAbs. 3). Sie lassen sich nur in der 72-Stunden-Meldung geltend machen und nur aus einem
+der drei Gründe, die Hugo zur Auswahl stellt. Die ENISA bekommt dann zunächst nur einen Teil der
+Angaben, und das zuständige CSIRT entscheidet über die Weitergabe.
 
 ## Nutzer informieren
 
@@ -204,8 +222,8 @@ Der Fall hält dafür einen eigenen Schritt bereit; der Text landet im Ereignisp
 :::caution[Wir melden nicht für Sie — und niemand anderes kann es]
 Die Meldeplattform der ENISA nimmt Meldungen über ihre Weboberfläche entgegen. Zugang haben
 benannte Ansprechpersonen des Herstellers über ein EU-Login mit Zwei-Faktor-Anmeldung. Eine
-Programmierschnittstelle stellt die ENISA zum Start nicht bereit (ENISA, FAQ zur Single Reporting
-Platform, Stand August 2026). Eine automatische Übermittlung aus einer Fremdanwendung ist damit
+Programmierschnittstelle stellt die ENISA bisher nicht bereit (ENISA, FAQ zur Single Reporting
+Platform, Stand Dezember 2026). Eine automatische Übermittlung aus einer Fremdanwendung ist damit
 technisch ausgeschlossen — nicht nur bei uns.
 :::
 
@@ -215,15 +233,17 @@ Der Ablauf sieht deshalb so aus:
    Plattform.
 2. **Export erzeugen.** Sie bekommen die Felder in der Reihenfolge des Formulars, jedes einzeln
    kopierbar, dazu ein PDF fürs Archiv.
-3. **In der Meldeplattform einloggen und einfügen.** Die Adresse veröffentlicht die ENISA auf
-   ihrer SRP-Seite.
+3. **In der Meldeplattform einloggen und einfügen**:
+   [portal.cra-srp.enisa.europa.eu](https://portal.cra-srp.enisa.europa.eu/). Der Export verlinkt sie.
 4. **Zurück in Hugo: „als eingereicht markieren“.**
 
-Den Zugang legen Sie einmal vorher an — das ist kein Fünf-Minuten-Schritt: Die erste
-Ansprechperson wählt bei der Registrierung das zuständige CSIRT aus, meldet sich per EU-Login an,
-akzeptiert die Bedingungen und trägt die Herstellerdaten ein. Weitere Ansprechpersonen lädt sie
-per Mail ein; diese Einladung verfällt nach sieben Tagen. Wer das erst anfängt, wenn die 24
-Stunden schon laufen, verliert sie damit.
+Legen Sie das **EU-Login mit Zwei-Faktor-Anmeldung vorher** an. Damit dauert die Registrierung auf der
+Plattform laut ENISA nur wenige Minuten, und sie empfiehlt, sich erst im Meldefall zu registrieren. Das
+zuständige CSIRT prüft die Zuordnung zum Hersteller nebenher; bis dahin sind bis zu 20 Meldungen möglich.
+Weitere Ansprechpersonen lädt die erste per Mail ein.
+
+Ist die Plattform gerade nicht erreichbar, melden Sie, sobald sie wieder läuft. Eilt es, dürfen Sie Ihr
+CSIRT direkt ansprechen; die Meldung über die Plattform ersetzt das nicht (ENISA, FAQ Nr. 25).
 
 ## Was „als eingereicht markieren“ bedeutet
 
@@ -248,5 +268,7 @@ diesem Fall eine kurze Begründung; sie steht im Protokoll und im Export.
 
 Zum Bußgeld: Für Verstöße gegen die Artikel 13 und 14 sieht die Verordnung bis zu 15 Mio. € oder
 2,5 % des weltweiten Jahresumsatzes vor, je nachdem, welcher Betrag höher ist (Art. 64 Abs. 2) —
-die Sanktionen selbst legt allerdings der nationale Gesetzgeber fest (Art. 64 Abs. 1). Und für die
+die Sanktionen selbst legt allerdings der nationale Gesetzgeber fest (Art. 64 Abs. 1). Das deutsche
+Durchführungsgesetz ist verkündet (BGBl. 2026 I Nr. 355); seine Bußgeldvorschriften gelten ab dem
+11. Dezember 2027, zuständig ist das BSI. Die Meldepflicht besteht davon unabhängig. Und für die
 24-Stunden-Frist gilt eine Ausnahme, siehe [Häufige Fragen](/faq/hersteller-cra/).

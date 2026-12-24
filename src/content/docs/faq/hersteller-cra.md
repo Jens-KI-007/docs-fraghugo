@@ -33,7 +33,8 @@ Schreiben Sie in den Fall, woran es lag — das steht dann im Protokoll und im E
 Zur Bußgeldfrage, in der gebotenen Genauigkeit: Für Verstöße gegen die Artikel 13 und 14 sieht
 die Verordnung Geldbußen bis 15 Mio. € oder 2,5 % des weltweiten Jahresumsatzes vor, je nachdem,
 welcher Betrag höher ist (Art. 64 Abs. 2). Die Sanktionen selbst legt allerdings der nationale
-Gesetzgeber fest (Art. 64 Abs. 1).
+Gesetzgeber fest (Art. 64 Abs. 1). Das deutsche Durchführungsgesetz ist verkündet (BGBl. 2026 I Nr. 355);
+seine Bußgeldvorschriften gelten ab dem 11. Dezember 2027, zuständig ist das BSI.
 
 :::note[Für die 24-Stunden-Frist gilt eine Ausnahme]
 Gegen **Kleinst- und Kleinunternehmen sollen wegen Versäumens der 24-Stunden-Frist keine
@@ -53,18 +54,18 @@ Nein — und das ist keine Zurückhaltung, sondern der Stand der Technik auf der
 
 Gemeldet wird über die einheitliche Meldeplattform, die die ENISA betreibt; Zugang haben benannte
 Ansprechpersonen Ihres Unternehmens über ein EU-Login mit Zwei-Faktor-Anmeldung. Eine
-Programmierschnittstelle stellt die ENISA zum Start nicht bereit (ENISA, FAQ zur Single Reporting
-Platform, Stand August 2026). Eine automatische Übermittlung aus einer Fremdanwendung ist damit
+Programmierschnittstelle stellt die ENISA bisher nicht bereit (ENISA, FAQ zur Single Reporting
+Platform, Stand Dezember 2026). Eine automatische Übermittlung aus einer Fremdanwendung ist damit
 technisch ausgeschlossen.
 
 Was wir tun: Die Uhr rechnet ab dem richtigen Anker, der Assistent kennt die Feldnamen und die
 Zeichengrenzen des Formulars, und der Export gibt Ihnen die Felder in der Reihenfolge des
-Formulars zum Übertragen. Was Sie tun: den Zugang **vorher** einrichten und die Meldung abgeben.
+Formulars zum Übertragen. Was Sie tun: das EU-Login **vorher** einrichten und die Meldung abgeben.
 
 Und noch einmal deutlich: Empfänger sind das für Sie zuständige, als Koordinator benannte CSIRT
 **und** die ENISA gleichzeitig — über den Meldeendpunkt Ihres CSIRT (Art. 14 Abs. 1 und 7). Für
 Deutschland ist das CERT-Bund beim BSI (ENISA, Liste der als Koordinatoren benannten CSIRTs,
-Stand 4. September 2026).
+abgerufen am 24. Dezember 2026).
 
 ## Müssen wir unsere SBOM veröffentlichen?
 
