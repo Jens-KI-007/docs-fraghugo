@@ -54,14 +54,16 @@ Alle Preise **netto**. Bei B2B-Kunden mit gültiger USt-ID innerhalb EU: Reverse
 
 ## Kündigung
 
-- **Monatlich**: zum Periodenende, keine Kündigungsfrist über Monat hinaus
-- **Jährlich**: zum Periodenende (also nach 12 Monaten)
-- Kündigung über das **Stripe-Kundenportal** — kein Anruf, keine Mail nötig
+Alle Verträge stehen unter *Einstellungen → Abo & Rechnungen → Ihre Abos*, jeder mit seiner Laufzeit.
+
+- **Ohne Mindestlaufzeit** (Website, Lieferkette, Hugo KI, Hugo NIS2, Hugo Hersteller): Knopf **Kündigen** neben dem Vertrag. Er endet mit dem bezahlten Monat oder Jahr.
+- **Mit Mindestlaufzeit** (Datenschutz, ISMS und Compliance-Suite 24 Monate, Schulungen und Arbeitsschutz 12 Monate): spätestens drei Monate vor dem Ende der Laufzeit, eine Mail an info@fraghugo.de genügt. Der letzte Tag dafür steht beim Vertrag.
+- Die Bestätigung mit dem Enddatum kommt per E-Mail. Bis dahin nehmen Sie die Kündigung an derselben Stelle zurück.
 - Nach dem Vertragsende können Sie Ihre Daten noch **30 Tage** [herunterladen](/erste-schritte/datenexport/)
 
 ## Rechnungen
 
-- Im Stripe-Kundenportal als PDF (Einstellungen → Abrechnung → Rechnungen)
+- Als PDF unter *Einstellungen → Abo & Rechnungen → Zahlungsweise und Rechnungen öffnen*
 - 12 Monate rückwirkend verfügbar
 - Automatischer Mailversand nach jeder Belastung
 

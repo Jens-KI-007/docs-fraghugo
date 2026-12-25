@@ -38,8 +38,8 @@ brauchen (TOM-Reifegrad, VVT-Vollständigkeit, Risikobewertung). Die Gewichte de
 
 ## Preis und Laufzeit
 
-49 € im Monat oder 490 € im Jahr, jeweils netto. Monatlich kündbar über das Stripe
-Customer Portal unter *Einstellungen → Abonnement*. Keine Mindestlaufzeit, keine
+49 € im Monat oder 490 € im Jahr, jeweils netto. Monatlich kündbar unter
+*Einstellungen → Abo & Rechnungen*. Keine Mindestlaufzeit, keine
 Einrichtungsgebühr.
 
 Enthalten in Hugo ISMS (alle Stufen), in der Compliance-Suite und in den DSB-Tarifen

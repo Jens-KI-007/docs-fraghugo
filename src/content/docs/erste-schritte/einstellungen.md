@@ -36,11 +36,13 @@ Standardmäßig sind alle kritischen Events aktiv (Datenpanne, abgelaufene Schul
 
 Wenn Sie mehrere Firmen betreuen (DSB-Modell), sehen Sie hier alle. Sie können hinzufügen, umbenennen, löschen.
 
-## Abrechnung
+## Abo & Rechnungen
 
 - Aktueller Tarif pro Bereich (Datenschutz, Website, Lieferkette).
 - **Rechnungen** als PDF herunterladen (12 Monate rückwirkend).
-- **Plan ändern** öffnet das Stripe-Customer-Portal — Up/Downgrade, Zahlungsmethode ändern, Abo kündigen.
+- **Ihre Abos** zeigt jeden Vertrag mit Laufzeit. Verträge ohne Mindestlaufzeit [kündigen](/faq/preise/) Sie dort mit einem Klick.
+- **Zahlungsweise und Rechnungen öffnen** führt zu unserem Zahlungsdienst Stripe.
+- Einen anderen Tarif wählen Sie auf der Kaufseite: [Tarif wechseln](/erste-schritte/upgrade/)
 
 ## Alle Daten herunterladen
 

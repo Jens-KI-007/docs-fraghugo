@@ -85,8 +85,8 @@ die Einrichtung, der CRA meldet das Produkt. Es kann sein, dass beides zugleich 
 
 ## Preis und Laufzeit
 
-**99 € im Monat oder 990 € im Jahr**, jeweils netto. Monatlich kündbar über das Stripe Customer
-Portal unter *Einstellungen → Abonnement*. Keine Mindestlaufzeit, keine Einrichtungsgebühr.
+**99 € im Monat oder 990 € im Jahr**, jeweils netto. Monatlich kündbar unter
+*Einstellungen → Abo & Rechnungen*. Keine Mindestlaufzeit, keine Einrichtungsgebühr.
 
 Enthalten in **Hugo ISMS Enterprise**. Wer diesen Tarif hat, braucht Hugo Hersteller nicht
 zusätzlich zu buchen.

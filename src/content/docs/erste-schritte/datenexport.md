@@ -64,7 +64,7 @@ Häkchen **„Meldungen von Hinweisgebern einschließen“** setzen. Geben Sie e
 ## Was nicht enthalten ist
 
 - Kennwörter, Schlüssel und die Verbindungen zu anderen Diensten, zum Beispiel zu Microsoft 365
-- Rechnungen und Abos: Sie stehen im Kundenportal unter „Abrechnung“
+- Rechnungen und Abos: Sie stehen unter *Einstellungen → Abo & Rechnungen*
 - wer in einer Phishing-Simulation geklickt hat. Die Kennzahlen je Kampagne sind dabei
 - die einzelnen Antworten, Auswertungen und Maßnahmenpläne Ihrer Zulieferer. Deren Ergebnis ist dabei
 - Arbeitsunterlagen von frag.hugo und technische Zwischenstände
