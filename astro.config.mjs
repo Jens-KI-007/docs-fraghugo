@@ -142,6 +142,7 @@ export default defineConfig({
 						{ label: 'Zulieferer verwalten', slug: 'lieferkette/zulieferer' },
 						{ label: 'Eigene Fragen', slug: 'lieferkette/eigene-fragen' },
 						{ label: 'Berichte', slug: 'lieferkette/reports' },
+						{ label: 'Schnittstelle (REST-API)', slug: 'lieferkette/schnittstelle' },
 					],
 				},
 				{

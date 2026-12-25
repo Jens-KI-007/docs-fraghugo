@@ -9,6 +9,8 @@ Klicken Sie auf **Zulieferer einladen**. Nur die E-Mail-Adresse ist Pflicht. Fir
 
 Der Zulieferer bekommt eine E-Mail mit einem Link, legt ein kostenloses Konto an und beantwortet den [Fragebogen](/lieferkette/self-assessment/). Haben Sie [eigene Fragen](/lieferkette/eigene-fragen/) angelegt, bekommt er sie am Ende dazu. Sobald er fertig ist, erscheint sein Ergebnis in Ihrer Liste.
 
+Die E-Mail nennt Ihre Firma. Haben Sie in den Einstellungen [Ihr Logo hochgeladen](/lieferkette/reports/) (Team und Enterprise), steht es oben in der E-Mail.
+
 ## Mehrere auf einmal
 
 Mit **CSV-Import** laden Sie bis zu 50 Zulieferer auf einmal ein. Die Datei darf höchstens 1 MB groß sein, die Spalten sind mit Komma getrennt. Vor dem Versand sehen Sie eine Vorschau.

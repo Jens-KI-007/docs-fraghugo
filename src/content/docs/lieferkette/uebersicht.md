@@ -23,6 +23,7 @@ Unternehmen, die unter § 30 BSIG (NIS2) fallen, müssen auch die Sicherheit ihr
 | [Profile lesen](/lieferkette/fuer-auftraggeber-profile/) | Auftraggeber: Sicherheitsprofil eines Zulieferers einordnen |
 | [Eigene Fragen](/lieferkette/eigene-fragen/) | Auftraggeber: den Fragebogen ergänzen |
 | [Berichte](/lieferkette/reports/) | Auftraggeber: Ergebnisse als PDF |
+| [Schnittstelle](/lieferkette/schnittstelle/) | Auftraggeber: Ergebnisse in die eigene Software holen |
 
 ## Der Fragebogen
 

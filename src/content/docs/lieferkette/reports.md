@@ -16,7 +16,7 @@ Die Antworten auf die 50 Standardfragen stehen in keinem Bericht. Sie bleiben be
 
 ## Eigenes Logo
 
-Laden Sie Ihr Logo in den Einstellungen der Lieferkette hoch (PNG, JPG, WebP oder SVG, höchstens 5 MB). Es erscheint dann auf allen Berichten.
+Laden Sie Ihr Logo in den Einstellungen der Lieferkette hoch (PNG, JPG, WebP oder SVG, höchstens 5 MB). Es erscheint dann auf allen Berichten und in den Einladungen an Ihre Zulieferer.
 
 ## Was der Nachweis für Audits leistet
 
