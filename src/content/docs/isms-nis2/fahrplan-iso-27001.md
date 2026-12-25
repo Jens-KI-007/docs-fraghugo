@@ -77,6 +77,9 @@ und wird erst mit **Vorschlag von Hugo übernehmen** gespeichert. Jedes Feld spe
 
 ### 2. Anwendbarkeitserklärung (Schritt 7)
 
+Die Anwendbarkeitserklärung gehört zu ISMS Professional. In ISMS Starter zeigt der Fahrplan an den Schritten 6, 7 und 9,
+was dort erst ab Professional geht.
+
 **Anwendbarkeit öffnen** listet alle 93 Maßnahmen aus Anhang A der ISO 27001 mit deutscher Kurzbezeichnung. Je
 Maßnahme entscheiden Sie **Ja** oder **Nein**. Bei Nein schreiben Sie kurz, warum; fehlt die Begründung, steht das
 rot am Feld und in der Kachel **Begründung fehlt**. Bei Ja wählen Sie den Stand der Umsetzung. Die Kacheln oben

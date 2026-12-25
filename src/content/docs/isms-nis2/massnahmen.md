@@ -13,7 +13,7 @@ Klicken Sie auf **Neue Maßnahme**. Sie geben an:
 
 - **Titel** (Pflicht) und **Beschreibung**
 - **ISO-27001-Control**: einer der 93 Punkte aus Anhang A der ISO 27001:2022
-- **Reifegrad** von 1 (initial) bis 5 (optimiert)
+- **Reifegrad** von 1 (initial) bis 5 (optimiert), ab ISMS Professional
 - **Verantwortliche Abteilung** und **Frist**
 - **Status**: offen, in Bearbeitung, erledigt oder verschoben
 

@@ -30,11 +30,12 @@ Ausfalldauer, damit alle nach demselben Maßstab einstufen.
 ## So stufen Sie ein
 
 Sie setzen die drei Werte im [Asset-Register](/isms-nis2/asset-register/), wenn Sie ein Asset anlegen oder bearbeiten.
-Die Seite **Schutzbedarfs-Analyse** zeigt alle Assets mit ihren Stufen und der Begründung.
+Schreiben Sie unter **Begründung der Einstufung** in einem Satz dazu, warum. Erst mit Begründung zählt der Schutzbedarf
+im [Fahrplan](/isms-nis2/fahrplan-iso-27001/) als bestimmt. Die Seite **Schutzbedarfs-Analyse** zeigt alle Assets mit ihren Stufen und der Begründung.
 
 ## Vorschlag aus dem Verarbeitungsverzeichnis
 
-Ist ein Asset mindestens einer Verarbeitung zugeordnet, vergleicht Hugo die Einstufung mit diesen drei Regeln:
+Den Vorschlag gibt es ab ISMS Professional. Ist ein Asset mindestens einer Verarbeitung zugeordnet, vergleicht Hugo die Einstufung mit diesen drei Regeln:
 
 - Die Verarbeitung enthält **besondere Kategorien nach Art. 9 DSGVO**, etwa Gesundheitsdaten: Vertraulichkeit mindestens hoch.
 - Daten gehen in ein **Drittland**: Vertraulichkeit mindestens hoch.

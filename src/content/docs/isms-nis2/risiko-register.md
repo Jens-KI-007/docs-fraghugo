@@ -19,15 +19,15 @@ Betrieb. Ein zweiter Import legt nichts doppelt an.
 - **Schwachstelle / Kontext**: warum es bei Ihnen passieren könnte und welche Systeme betroffen wären
 - **Eintrittswahrscheinlichkeit** von 1 bis 5
 - **Schaden** von 1 bis 5, getrennt für Vertraulichkeit, Integrität und Verfügbarkeit
-- **Behandlung**, zum Beispiel reduzieren oder akzeptieren
-- **Status**: offen, in Behandlung, akzeptiert oder erledigt
+- **Behandlung**, zum Beispiel reduzieren oder akzeptieren (ab ISMS Professional)
+- **Status**: offen, in Behandlung, akzeptiert oder erledigt (ab ISMS Professional)
 
 Der Risikowert ist die Eintrittswahrscheinlichkeit mal dem höchsten der drei Schadenswerte. Ab 9 zählt ein Risiko als hoch.
 
 ## Matrix und Filter
 
-Die 5×5-Matrix zeigt, wie sich Ihre Risiken verteilen. Über die Kennzahlen darüber filtern Sie auf hohe oder offene
-Risiken. Die Matrix gibt es unter [Berichte](/isms-nis2/isms-reports/) auch zum Herunterladen.
+Die 5×5-Matrix zeigt, wie sich Ihre Risiken verteilen. Über die Kennzahlen darüber filtern Sie auf hohe Risiken,
+ab ISMS Professional auch auf offene. Die Matrix gibt es unter [Berichte](/isms-nis2/isms-reports/) auch zum Herunterladen.
 
 ## Was Sie selbst festhalten
 

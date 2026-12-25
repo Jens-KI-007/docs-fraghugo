@@ -14,6 +14,8 @@ Aus Ihren ISMS-Daten erzeugt Hugo vier Dokumente.
 | **Reifegrad-Übersicht** | mittlerer Reifegrad je Themenfeld als Balken | HTML |
 | **Asset-Inventar** | alle Assets mit Kategorie und Schutzbedarf | CSV |
 
+Anwendbarkeitserklärung und Reifegrad-Übersicht gibt es ab ISMS Professional, die beiden anderen in jeder Stufe.
+
 Die HTML-Dateien öffnen Sie im Browser. Brauchen Sie ein PDF, drucken Sie die Seite dort als PDF.
 
 ## Anwendbarkeitserklärung

@@ -15,12 +15,15 @@ die Sie auf Ihren Betrieb zuschneiden.
 3. **Anpassen:** Ändern Sie den Text. Tragen Sie Ihre Systeme, Zuständigkeiten und Fristen ein.
 4. **Freigeben lassen:** Legen Sie den Text der Geschäftsführung vor. Diese Freigabe läuft außerhalb von Hugo.
 5. **In Kraft setzen:** Stellen Sie den Stand auf **In Kraft** und tragen Sie **Gültig ab** ein.
-6. **Bestätigen lassen:** Schicken Sie die Richtlinie an Ihre Mitarbeitenden.
+6. **Bestätigen lassen:** Schicken Sie die Richtlinie an Ihre Mitarbeitenden (ab ISMS Professional).
 
 Zu jeder eigenen Richtlinie gehören Titel, Stand (Entwurf, In Kraft oder Archiviert), Fassung, Gültig ab, Nächste
-Überprüfung und der Text.
+Überprüfung und der Text. In ISMS Starter ändern Sie Text, Stand und Gültig ab. Eigener Titel, neue Fassung, Prüftermin und
+das Hochladen vorhandener Richtlinien als Datei gehören zu ISMS Professional.
 
 ## Bestätigung durch die Mitarbeitenden
+
+Die Bestätigung gibt es ab ISMS Professional.
 
 Mit **Zur Bestätigung an alle schicken** bekommt jede Person mit hinterlegter E-Mail-Adresse einen eigenen Link. Sie
 liest die Richtlinie und bestätigt den Empfang, ein Konto braucht sie dafür nicht. Auf der Seite steht zum Beispiel:

@@ -23,6 +23,28 @@ ISO 27001 verlangen, setzen es voraus. Diese Anleitungen führen Sie durch beide
 | [BSI-Registrierung](/isms-nis2/bsi-registrierung/) | Pflicht-Meldung an BSI nach NIS2 |
 | [GF-Schulung § 38](/isms-nis2/gf-schulung/) | Geschäftsführungs-Pflicht-Schulung |
 
+## Was in welchem Tarif steckt
+
+Alle Bausteine oben gibt es in jeder Stufe von Hugo ISMS. Im Umfang unterscheiden sie sich:
+
+| | Starter | Professional | Enterprise |
+|---|---|---|---|
+| [Asset-Register](/isms-nis2/asset-register/) | bis 50 Assets | ohne Grenze | ohne Grenze |
+| [Schutzbedarf](/isms-nis2/schutzbedarf/) | selbst einstufen | auch mit Vorschlag aus dem Verarbeitungsverzeichnis | wie Professional |
+| [Risiken](/isms-nis2/risiko-register/) | bewerten, 5×5-Matrix | dazu Behandlung und Status | wie Professional |
+| [Maßnahmen](/isms-nis2/massnahmen/) | mit Frist und Verantwortung | dazu Reifegrad 1 bis 5 | wie Professional |
+| Anwendbarkeitserklärung (SoA) | – | ja, als PDF | ja, als PDF |
+| [Richtlinien](/isms-nis2/richtlinien/) | 47 Muster übernehmen, Text anpassen, in Kraft setzen | dazu eigene Titel, Fassungen, Prüftermine und Dateien | wie Professional |
+| Bestätigung durch Mitarbeitende | – | ja | ja |
+| Antworten auf Sicherheits-Fragebögen | – | ja | ja |
+| Hugo Hersteller (Cyber Resilience Act) | – | – | ja |
+
+Fahrplan, Nur-Lese-Link, NIS2-Vorfälle, BSI-Registrierung und die Schulung der Geschäftsleitung sind in jeder Stufe
+enthalten. In der Compliance-Suite steckt mindestens der Umfang von Professional.
+
+Wechseln Sie in eine kleinere Stufe, bleibt alles lesbar, was Sie angelegt haben. Neu anlegen und ändern können Sie dann
+nur, was zur kleineren Stufe gehört.
+
 ## Bin ich NIS2-betroffen?
 
 In der Regel ja, wenn beides zutrifft:

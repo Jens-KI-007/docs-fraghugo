@@ -27,13 +27,14 @@ Anwendbarkeitserklärung bauen auf diesem Register auf.
 
 - **Name** und **Kategorie** (Pflicht)
 - **Beschreibung** und **verantwortliche Abteilung**
-- den **Schutzbedarf** für Vertraulichkeit, Integrität und Verfügbarkeit, siehe [Schutzbedarf](/isms-nis2/schutzbedarf/)
-- unter **Verarbeitungen, die dieses Asset nutzen** die passenden Einträge aus Ihrem
+- den **Schutzbedarf** für Vertraulichkeit, Integrität und Verfügbarkeit mit einer kurzen **Begründung**, siehe
+  [Schutzbedarf](/isms-nis2/schutzbedarf/)
+- ab ISMS Professional unter **Verarbeitungen, die dieses Asset nutzen** die passenden Einträge aus Ihrem
   [Verarbeitungsverzeichnis](/datenschutz/vvt/). Aus dieser Zuordnung leitet Hugo den Vorschlag zum Schutzbedarf ab.
 
 ## Vorschläge aus dem Verarbeitungsverzeichnis
 
-Mit **Aus VVT vorschlagen lassen** liest Hugo die Empfänger aus Ihrem Verarbeitungsverzeichnis und schlägt sie als
+Ab ISMS Professional: Mit **Aus VVT vorschlagen lassen** liest Hugo die Empfänger aus Ihrem Verarbeitungsverzeichnis und schlägt sie als
 Assets vor. Übernehmen Sie einen Vorschlag, ist das Asset gleich den Verarbeitungen zugeordnet, in denen es vorkommt.
 
 Geräte, Netzwerke und Cloud-Konten liest Hugo nicht automatisch ein. Eine vorhandene Inventarliste können Sie am Ende
@@ -44,6 +45,11 @@ Das Register hält Ihre Hardware, Software und Dienste fest. Das laufende **Betr
 Austausch, Lizenzpflege) übernimmt bei Unternehmen ohne eigene IT ein Managed-IT-Dienstleister wie
 [kjello](https://www.kjello.de/funktionen/geraete-management).
 :::
+
+## Wie viele Assets möglich sind
+
+ISMS Starter enthält 50 Assets. Unter den Kennzahlen steht, wie viele davon belegt sind. Sind alle belegt, können Sie die
+vorhandenen weiter bearbeiten, aber kein neues anlegen. Ab ISMS Professional gibt es keine Grenze.
 
 ## Liste ausgeben
 
