@@ -40,7 +40,7 @@ Wenn Sie mehrere Firmen betreuen (DSB-Modell), sehen Sie hier alle. Sie können 
 
 - Aktueller Tarif pro Bereich (Datenschutz, Website, Lieferkette).
 - **Rechnungen** als PDF herunterladen (12 Monate rückwirkend).
-- **Ihre Abos** zeigt jeden Vertrag mit Laufzeit. Verträge ohne Mindestlaufzeit [kündigen](/faq/preise/) Sie dort mit einem Klick.
+- **Ihre Abos** zeigt jeden Vertrag mit Laufzeit. Verträge ohne Mindestlaufzeit [kündigen](/faq/preise/) Sie dort mit einem Klick. Hat eine andere Person aus Ihrer Verwaltung gebucht, steht ihr Name dabei. Kündigen und Rechnungen öffnen geht dann nur in deren Konto.
 - **Zahlungsweise und Rechnungen öffnen** führt zu unserem Zahlungsdienst Stripe.
 - Einen anderen Tarif wählen Sie auf der Kaufseite: [Tarif wechseln](/erste-schritte/upgrade/)
 
