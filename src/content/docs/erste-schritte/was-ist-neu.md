@@ -5,7 +5,7 @@ description: Die App ist neu geordnet — Bereiche statt Einzelpunkte, „Ihr We
 
 ## Dezember 2026: Alle Daten in einer Datei
 
-Unter **Einstellungen → Daten & Datenschutz** laden Sie alle Einträge Ihrer Firma aus allen Bereichen samt hochgeladenen
+Unter **Einstellungen → Datenexport** laden Sie alle Einträge Ihrer Firma aus allen Bereichen samt hochgeladenen
 Dateien als ZIP-Datei herunter. Hugo zählt mit und sagt Ihnen, ob etwas fehlt.
 [Alle Daten herunterladen](/erste-schritte/datenexport/)
 

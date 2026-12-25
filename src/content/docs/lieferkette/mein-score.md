@@ -1,38 +1,39 @@
 ---
-title: Mein Score (Lieferanten-Sicht)
-description: Ihr Sicherheits-Profil als Lieferant — Score, Zertifikate, Self-Assessment-Resultate teilen.
+title: Mein Score (Sicht als Zulieferer)
+description: Ihr Ergebnis aus dem Self-Assessment ansehen, für Auftraggeber freigeben, teilen und erneuern.
 ---
 
-![Mein Score mit Spider-Chart](/screenshots/lieferkette/mein-score.png)
+Nach dem [Self-Assessment](/lieferkette/self-assessment/) steht Ihr Ergebnis unter **Lieferkette → Mein Score**. Es ist auf jedem Gerät da, an dem Sie sich anmelden.
 
-Als Lieferant zeigen Sie Ihren Sicherheitsstand hier. Ihr Score wird automatisch berechnet aus dem [Self-Assessment](/lieferkette/self-assessment/) — je vollständiger + besser, desto höher.
+## Was Sie sehen
 
-## Was zu sehen ist
+- **Score** von 0 bis 100 und die Stufe A bis F
+- **Netzdiagramm** mit den sechs Kategorien
+- **Gültig bis**: drei Monate nach dem Abschluss
+- **Ergebnisse nach Kategorie** mit den Fragen, die Sie mit „Nein“ oder „Teilweise“ beantwortet haben
 
-- **Score 0–100** — als großer Wert oben.
-- **Spider-Chart** — Stand in den 8 Kategorien (Infosec, Datenschutz, Verfügbarkeit, ...).
-- **Letzte Aktualisierung** — wann haben Sie zuletzt geantwortet.
-- **Zertifikate** — ISO 27001, BSI C5, TISAX, SOC 2 — hochladbar mit Gültigkeit.
+## Freigaben
 
-## Score teilen
+Hat ein Auftraggeber Sie eingeladen, sieht er Ihr Ergebnis, sobald Sie den Fragebogen abgeschlossen haben. Auf der Ergebnisseite können Sie jede Freigabe einzeln **widerrufen** und später wieder erteilen.
 
-Drei Wege:
+| Der Auftraggeber sieht | Der Auftraggeber sieht nicht |
+|---|---|
+| Score, Stufe und Werte je Kategorie | Ihre Antworten auf die 50 Standardfragen |
+| Datum und Gültigkeit | |
+| Ihre Antworten auf seine eigenen Fragen | Ihre Antworten auf Fragen anderer Auftraggeber |
 
-- **Öffentlicher Link** — `mertens-logistik.fraghugo.shield/profile` (Sie können den Link aktivieren/deaktivieren). Jeder mit dem Link sieht Ihren Score + Zertifikate.
-- **Tender-Link** — temporärer Link, der nach 30 Tagen abläuft, für eine konkrete Ausschreibung.
-- **Direkt-Einladung** — Sie geben die Mail-Adresse eines potentiellen Auftraggebers ein, er bekommt einen Token-Link mit Login.
+## Link zum Prüfen
 
-## Was Auftraggeber sehen
+Mit **Score teilen** kopieren Sie einen öffentlichen Link. Wer ihn öffnet, sieht, dass das Ergebnis echt ist und wie lange es gilt. Den Link können Sie zum Beispiel einem Angebot beilegen.
 
-- Ihr Score
-- Antworten in den 50 Fragen (Sie können Felder als „nicht teilen“ markieren, dann erscheinen sie geblurrt)
-- Hochgeladene Zertifikate
-- Ablaufdaten
+## Premium
 
-## Score verbessern
+Mit Premium (49 € im Monat, netto) kommen dazu:
 
-Klicken Sie auf einen schwachen Bereich → konkrete Empfehlung was zu tun. Manche sind organisatorisch (Policy schreiben), manche technisch (2FA aktivieren).
+- ein **PDF-Zertifikat** mit QR-Code, der auf die Prüfseite führt
+- eine **Maßnahmenliste** für Ihre drei schwächsten Kategorien
+- der **Branchen-Benchmark**, sobald genug Vergleichswerte vorliegen
 
-## Re-Assessment
+## Erneuern
 
-Mindestens jährlich neu beantworten. Hugo erinnert Sie. Veraltete Assessments werden im Auftraggeber-Dashboard als „veraltet“ markiert.
+Läuft Ihr Ergebnis bald ab, steht oben **Re-Assessment empfohlen**. Ihre letzten Antworten sind dann schon eingetragen.

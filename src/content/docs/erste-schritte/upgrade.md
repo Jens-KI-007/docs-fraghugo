@@ -75,7 +75,7 @@ Wenn Sie z.B. die Datenschutz-Suite haben und nur kurzfristig 2 zusätzliche Ber
 - Ein **Einmalkauf** wie die Schulung der Geschäftsleitung erscheint nicht im
   Stripe-Portal — dort gibt es nichts zu kündigen. Der Zugang läuft nach zwölf Monaten
   von selbst aus; das Ablaufdatum steht unter *Einstellungen → Abonnement*.
-- Nach dem Vertragsende können Sie Ihre Daten noch mindestens 30 Tage [herunterladen](/erste-schritte/datenexport/).
+- Nach dem Vertragsende können Sie Ihre Daten noch 30 Tage [herunterladen](/erste-schritte/datenexport/).
 - **Ausnahme Hugo Hersteller:** Die Meldeakte bleibt nach der Kündigung zwölf Monate
   lesbar und exportierbar — sie ist Ihr Nachweis darüber, dass Sie eine gesetzliche
   Meldepflicht erfüllt haben. Neue Einträge und Änderungen sind ab der Kündigung

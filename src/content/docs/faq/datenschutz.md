@@ -41,11 +41,11 @@ Nicht zugreifend:
 
 ## Kann ich meine Daten exportieren?
 
-Ja, jederzeit. Unter **Einstellungen → Daten & Datenschutz** lädt der Hauptadministrator eine ZIP-Datei mit allen Einträgen Ihrer Firma (JSON und CSV für Excel) und den hochgeladenen Dateien herunter. [Alle Daten herunterladen](/erste-schritte/datenexport/)
+Ja, jederzeit. Unter **Einstellungen → Datenexport** lädt der Hauptadministrator eine ZIP-Datei mit allen Einträgen Ihrer Firma (JSON und CSV für Excel) und den hochgeladenen Dateien herunter. [Alle Daten herunterladen](/erste-schritte/datenexport/)
 
 ## Was passiert nach Kündigung?
 
-- Nach dem Vertragsende können Sie Ihre Daten noch **mindestens 30 Tage** [herunterladen](/erste-schritte/datenexport/) (AGB § 6.7).
+- Nach dem Vertragsende können Sie Ihre Daten noch **30 Tage** [herunterladen](/erste-schritte/datenexport/) (AGB § 6.7).
 - Danach dürfen wir die Daten löschen, soweit keine gesetzliche Aufbewahrungsfrist entgegensteht.
 - Möchten Sie, dass wir sofort löschen und Ihnen das bestätigen, schreiben Sie an [support@fraghugo.de](mailto:support@fraghugo.de).
 

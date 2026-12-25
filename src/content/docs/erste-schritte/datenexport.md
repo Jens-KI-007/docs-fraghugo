@@ -11,7 +11,8 @@ Tarif enthalten und kostet nichts.
 
 ## So geht es
 
-1. Öffnen Sie die **Einstellungen** und gehen Sie ganz nach unten zu **Daten & Datenschutz**.
+1. Öffnen Sie **Einstellungen → Datenexport**. In den Datenschutz-Einstellungen finden Sie denselben Knopf ganz unten
+   unter **Daten & Datenschutz**.
 2. Klicken Sie auf **Daten exportieren** und lassen Sie das Fenster offen, bis die Datei heruntergeladen ist. Bei vielen
    hochgeladenen Dateien dauert das einige Minuten.
 3. Lesen Sie die Meldung darunter. Hugo zählt mit und sagt Ihnen, ob alles in der Datei ist oder welcher Teil fehlt.
@@ -72,7 +73,10 @@ und in der `LIESMICH.txt`.
 
 ## Wechsel zu einem anderen Anbieter
 
-Exportieren Sie, solange Ihr Vertrag läuft. Nach dem Vertragsende haben Sie dafür noch mindestens 30 Tage Zeit
-([AGB § 6.7](https://www.fraghugo.de/agb/)). Einträge verweisen über das Feld `id` aufeinander: So findet der neue
+Exportieren Sie am besten, solange Ihr Vertrag läuft. Nach dem Vertragsende haben Sie dafür noch 30 Tage Zeit
+([AGB § 6.7](https://www.fraghugo.de/agb/)). Die gekündigten Bereiche sind dann gesperrt, anmelden können Sie sich
+weiter: Startseite und **Einstellungen → Datenexport** nennen den letzten Tag. Danach dürfen wir die Daten löschen.
+
+Einträge verweisen über das Feld `id` aufeinander: So findet der neue
 Anbieter zum Beispiel heraus, welcher Dienstleister zu welcher Verarbeitung gehört. Kommt er mit dem Aufbau nicht
 zurecht, schreiben Sie uns an [support@fraghugo.de](mailto:support@fraghugo.de).

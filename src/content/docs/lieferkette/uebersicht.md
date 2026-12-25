@@ -1,38 +1,40 @@
 ---
 title: Lieferkette — Übersicht
-description: Self-Assessment als Lieferant oder Zulieferer-Verwaltung als Auftraggeber — beides in einem Modul.
+description: Selbstauskunft als Zulieferer oder Überblick über Ihre Zulieferer als Auftraggeber, beides in einem Modul.
 ---
 
-NIS2 + DORA + Lieferkettengesetz: Mittelständler müssen prüfen, ob ihre Zulieferer sicher sind. Großkunden verlangen das im Tender. Sie sind meistens auf BEIDEN Seiten:
+Unternehmen, die unter § 30 BSIG (NIS2) fallen, müssen auch die Sicherheit ihrer Lieferkette im Blick behalten. Deshalb fragen sie ihre Zulieferer. Viele Firmen stehen auf beiden Seiten:
 
-- **Als Lieferant**: Ihr Kunde fragt nach Ihrem Sicherheits-Status → Sie füllen das Self-Assessment aus und teilen den Score.
-- **Als Auftraggeber**: Sie wollen wissen, ob Ihre Zulieferer sicher sind → Sie laden sie zum Assessment ein und sehen die Antworten im Dashboard.
+- **Als Zulieferer** beantworten Sie einmal 50 Fragen und geben Ihren Auftraggebern das Ergebnis frei.
+- **Als Auftraggeber** laden Sie Ihre Zulieferer ein und sehen deren Ergebnisse in einer Liste.
 
-## Was wohin?
+## Was finde ich wo?
 
-| Funktion | Wer nutzt's |
+| Seite | Für wen |
 |---|---|
-| [Sicherheitsprofil](/lieferkette/sicherheitsprofil/) | Lieferanten — eine Adresse, die die immer gleichen Fragen beantwortet |
-| [Sicherheits-Check](/lieferkette/sicherheits-check/) | Jede Firma — 30 Fragen, die wichtigsten Lücken und was zuerst zu tun ist |
-| [Nachweismappe und Nur-Lese-Link](/lieferkette/nachweismappe/) | Lieferanten — PDF oder Link für Kunden, Cyberversicherer und Zertifizierungsstelle |
-| [Fragebögen beantworten](/lieferkette/fragebogen-beantworten/) | Lieferanten — fremden Bogen hochladen, aus den eigenen Nachweisen beantworten lassen |
-| [Mein Score](/lieferkette/mein-score/) | Lieferanten — eigenes Profil zeigen |
-| [Self-Assessment](/lieferkette/self-assessment/) | Lieferanten — Fragebogen ausfüllen |
-| [Lieferketten-Dashboard](/lieferkette/dashboard/) | Auftraggeber — Status aller Lieferanten |
-| [Zulieferer verwalten](/lieferkette/zulieferer/) | Auftraggeber — einladen, prüfen, ausschließen |
-| [Profile lesen](/lieferkette/fuer-auftraggeber-profile/) | Auftraggeber — Sicherheitsprofil eines Zulieferers einordnen |
-| [Eigene Fragen](/lieferkette/eigene-fragen/) | Auftraggeber — Standard-Fragebogen erweitern |
-| [Reports](/lieferkette/reports/) | Auftraggeber — Compliance-Reports für Audit |
+| [Sicherheitsprofil](/lieferkette/sicherheitsprofil/) | Zulieferer: eine Adresse, die die immer gleichen Fragen beantwortet |
+| [Sicherheits-Check](/lieferkette/sicherheits-check/) | Jede Firma: 30 Fragen, die wichtigsten Lücken und was zuerst zu tun ist |
+| [Nachweismappe und Nur-Lese-Link](/lieferkette/nachweismappe/) | Zulieferer: PDF oder Link für Kunden, Cyberversicherer und Zertifizierungsstelle |
+| [Fragebögen beantworten](/lieferkette/fragebogen-beantworten/) | Zulieferer: fremden Bogen hochladen und aus den eigenen Nachweisen beantworten lassen |
+| [Self-Assessment](/lieferkette/self-assessment/) | Zulieferer: die 50 Fragen beantworten |
+| [Mein Score](/lieferkette/mein-score/) | Zulieferer: Ergebnis ansehen, freigeben, erneuern |
+| [Lieferketten-Dashboard](/lieferkette/dashboard/) | Auftraggeber: Stand aller Zulieferer |
+| [Zulieferer verwalten](/lieferkette/zulieferer/) | Auftraggeber: einladen, erinnern, entfernen |
+| [Profile lesen](/lieferkette/fuer-auftraggeber-profile/) | Auftraggeber: Sicherheitsprofil eines Zulieferers einordnen |
+| [Eigene Fragen](/lieferkette/eigene-fragen/) | Auftraggeber: den Fragebogen ergänzen |
+| [Berichte](/lieferkette/reports/) | Auftraggeber: Ergebnisse als PDF |
 
-## Fragebogen-Standard
+## Der Fragebogen
 
-50 Standardfragen, gegliedert in 8 Kategorien:
+50 Fragen in sechs Kategorien:
 
-1. Informationssicherheit (Policy, ISMS, ISO 27001)
-2. Datenschutz (DSB, AVV, TOMs)
-3. Verfügbarkeit (Backups, Notfallplan, RTO/RPO)
-4. Personal (Schulungen, Zugangskontrolle, Off-Boarding)
-5. Drittparteien-Risiko
-6. Vorfall-Management
-7. Compliance (NIS2, DORA, branchen-spezifisch)
-8. Physische Sicherheit
+| Kategorie | Fragen | Anteil am Score |
+|---|---|---|
+| Informationssicherheits-Management | 10 | 20 % |
+| Zugangskontrollen und Identitätsmanagement | 8 | 20 % |
+| Datensicherung und Wiederherstellung | 7 | 15 % |
+| Incident Response und Meldewesen | 8 | 20 % |
+| Lieferketten-Sicherheit | 8 | 15 % |
+| Mitarbeiter und Awareness | 9 | 10 % |
+
+Aus den Antworten entsteht ein Score von 0 bis 100 mit einer Stufe: A ab 90, B ab 75, C ab 60, D ab 40, E ab 20, darunter F. Es ist eine Selbstauskunft. Niemand prüft die Antworten vor Ort.

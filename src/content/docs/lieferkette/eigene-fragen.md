@@ -1,35 +1,29 @@
 ---
 title: Eigene Fragen
-description: Standard-Fragebogen mit eigenen Fragen erweitern — z.B. branchen-spezifisch oder regulatorisch.
+description: Den Standard-Fragebogen um bis zu zehn eigene Fragen ergänzen, zum Beispiel zu Ihrer Branche.
 ---
 
-![Eigene Fragen Editor](/screenshots/lieferkette/eigene-fragen.png)
-
-Die 50 Standardfragen decken den Mainstream ab. Für Ihre Branche brauchen Sie oft Spezial-Fragen:
-
-- **Pharma**: GxP-Validierung der Software
-- **Banken**: DORA-spezifische Aspekte
-- **Automotive**: TISAX-Anforderungen
-- **Behörden**: IT-Grundschutz-Bausteine
+Die 50 Standardfragen sind für alle gleich. Brauchen Sie von Ihren Zulieferern mehr, ergänzen Sie bis zu **zehn eigene Fragen**. Das geht ab dem Tarif Team.
 
 ## Frage anlegen
 
-Klicken Sie „+ Neue Frage“. Sie geben ein:
-- **Fragetext** + Erklärung
-- **Kategorie** (frei wählbar oder einer der Standard-Kategorien zugeordnet)
-- **Antwort-Typ**: Ja/Nein/Teilweise (Standard) ODER Freitext ODER Auswahl-Liste ODER Datei-Upload
-- **Pflicht / optional**
-- **Gewichtung im Score** (0–10) — wie stark fließt sie in den Gesamt-Score ein
+Klicken Sie auf **Neue Frage**, schreiben Sie den Fragetext und wählen Sie, wie geantwortet wird:
 
-## Fragen-Sets
+- **Ja / Nein / Teilweise**
+- **Freitext**
 
-Sie können Fragen in **Sets** gruppieren und Sets pro Lieferant zuweisen — z.B. „Pharma-Pflicht-Fragen“ nur an pharma-bezogene Lieferanten schicken.
+Für einige Branchen gibt es fertige Vorlagen, die Sie übernehmen und ändern können. Eine Frage lässt sich jederzeit ausschalten oder löschen.
 
-## Aus Vorlagen-Bibliothek
+## Was der Zulieferer sieht
 
-Hugo bietet **kuratierte Fragen-Sets** pro Branche (TISAX 2.0, DORA-Lieferanten-Anforderungen, BAFIN MaRisk, ...). Sie können die einzeln importieren und anpassen.
+Ihre Fragen stehen am Ende des Fragebogens unter **Branchenspezifisch**, mit Ihrem Firmennamen. Alle verbundenen Zulieferer bekommen dieselben Fragen. Wer den Fragebogen schon abgeschlossen hat, beantwortet sie beim nächsten Mal.
 
-## Tipps
+## Wo die Antworten stehen
 
-- **Nicht zu viele Fragen** — Lieferanten füllen 50 Standard + 10 Custom willig aus. 50 Standard + 80 Custom werden sie schleifen lassen.
-- **Frage erst klären, dann ergänzen** — wenn Sie eine Frage 5× wiederholen, weil Standardfrage zu unklar war, lieber Standardfrage als Kommentar präzisieren statt eigene Frage.
+Öffnen Sie den Zulieferer in der Liste. Unter **Antworten auf Ihre Fragen** steht, was er geschrieben hat. Dieselben Antworten finden Sie im [Bericht zu diesem Zulieferer](/lieferkette/reports/).
+
+Eigene Fragen zählen **nicht in den Score**. So bleiben die Ergebnisse aller Zulieferer vergleichbar.
+
+## Tipp
+
+Fragen Sie nur, was Sie wirklich brauchen. Drei gezielte Fragen werden eher sorgfältig beantwortet als zehn allgemeine.

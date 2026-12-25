@@ -1,55 +1,27 @@
 ---
-title: Reports
-description: Compliance-Reports zum Versenden — Audit-Vorlage, Management-One-Pager, NIS2-Lieferantenbericht.
+title: Berichte
+description: Die Ergebnisse Ihrer Zulieferer als PDF, für die Leitung, für Prüfer oder zu einem einzelnen Zulieferer.
 ---
 
-![Reports-Auswahl](/screenshots/lieferkette/reports.png)
+Unter **Lieferkette → Berichte** erstellen Sie PDFs aus den aktuellen Ergebnissen Ihrer Zulieferer.
 
-Hier erzeugen Sie Berichte über Ihre Lieferkette für externe Stakeholder.
+| Bericht | Inhalt | Tarif |
+|---|---|---|
+| Übersicht | Alle Zulieferer mit Score, Stufe und Status | Team, Enterprise |
+| Bericht zu einem Zulieferer | Netzdiagramm, Stärken und Schwächen, Verlauf, Antworten auf Ihre eigenen Fragen | Team, Enterprise |
+| Nachweis für Audits | Vorgehen, Bewertungsmaßstab, Zuordnung der Kategorien zu § 30 Abs. 2 BSIG, Ergebnisse, Unterschriftsfeld | Team, Enterprise |
+| Individueller Bericht | Eigener Titel, Auswahl der Zulieferer, des Zeitraums und der Abschnitte, ohne Hinweis auf frag.hugo | Enterprise |
 
-## Verfügbare Report-Typen
+Die Antworten auf die 50 Standardfragen stehen in keinem Bericht. Sie bleiben beim Zulieferer.
 
-### Management-Bericht (1 Seite)
-- Anzahl Lieferanten, durchschnittlicher Score, % kritische Lieferanten
-- Top-3 Risiken
-- Geplante Maßnahmen
-- Vergleich zum Vorjahr
+## Eigenes Logo
 
-Perfekt für Vorstands-Sitzung.
+Laden Sie Ihr Logo in den Einstellungen der Lieferkette hoch (PNG, JPG, WebP oder SVG, höchstens 5 MB). Es erscheint dann auf allen Berichten.
 
-### Audit-Bericht (vollständig)
-- Methodik (50 Fragen + Custom)
-- Pro Lieferant Score, kritische Befunde, Maßnahmen
-- Zertifikate-Übersicht
-- Frist-Lage (wie viele veraltet)
+## Was der Nachweis für Audits leistet
 
-Eignet sich für externe Wirtschaftsprüfer / Aufsichts-Audits.
+Er zeigt einem Prüfer, dass Sie Ihre Zulieferer nach einem festen Vorgehen abfragen und wann das zuletzt war. Die Ergebnisse beruhen auf Selbstauskünften der Zulieferer. Ein Zertifikat oder eine behördliche Bestätigung ist der Bericht nicht.
 
-### NIS2-Lieferantenbericht
-- Spezial-Bericht: alle Lieferanten die NIS2-relevant sind
-- Schwachstellen-Liste pro Lieferant
-- „Was passiert wenn dieser Lieferant ausfällt“-Notfallszenarien
+## Tipp
 
-Pflicht-Anhang zur **BSI-Registrierung** für betroffene Firmen.
-
-### Custom-Report
-- Sie wählen Datenfelder, Filter, Diagrammtypen.
-- Speicherbar als Vorlage, monatlich automatisch erzeugen lassen.
-
-## Ausgabe
-
-Alle Reports gibt's als:
-- **PDF** (gebrandet mit Ihrem Logo)
-- **Excel** (Roh-Daten zum Weiterverarbeiten)
-- **Powerpoint** (für Präsentationen)
-
-## Wiederholung
-
-Pro Report-Typ einstellbar: Einmalig / Quartalsweise / Jährlich.
-
-Bei Wiederholung schickt Hugo automatisch eine Mail mit dem fertigen Report an den von Ihnen konfigurierten Empfänger-Kreis.
-
-## Tipps
-
-- **Erst klein anfangen**: Management-Bericht monatlich, Audit-Bericht jährlich.
-- **Empfänger spezifisch wählen** — Vorstand will Übersicht, Compliance-Officer will Details.
+Erstellen Sie den Nachweis einmal im Quartal und legen Sie ihn zu Ihren Unterlagen. Ein Ergebnis gilt drei Monate, so lässt sich der Verlauf lückenlos zeigen.

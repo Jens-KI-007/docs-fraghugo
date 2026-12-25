@@ -1,53 +1,36 @@
 ---
 title: Zulieferer verwalten
-description: Lieferanten einladen, deren Profil prüfen, Re-Assessment anstoßen, Risiko-Klasse pflegen.
+description: Zulieferer einzeln oder per CSV einladen, an offene Einladungen erinnern und Einträge entfernen.
 ---
-
-![Zulieferer-Liste mit Aktionen](/screenshots/lieferkette/zulieferer.png)
-
-Die operative Seite des Lieferketten-Bereichs — hier legen Sie neue Zulieferer an, laden Sie ein, prüfen Antworten, fordern Updates an.
-
-## Neuen Zulieferer hinzufügen
-
-Klicken Sie „+ Zulieferer“. Sie brauchen:
-- Firmenname
-- Mail-Adresse Kontaktperson
-- Branche (optional, für Branchen-Filter)
-- Risiko-Klasse: **kritisch** (essentiell für Ihren Betrieb, Ausfall = Stopp), **wichtig** (relevant), **standard** (austauschbar)
-
-Optional gleich mit einladen.
 
 ## Einladen
 
-Sie wählen Lieferant + Einladungstyp:
-- **Standard-Self-Assessment** — bekommt den 50-Fragen-Fragebogen
-- **Plus eigene Fragen** — falls Sie Custom-Fragen erstellt haben
-- **Nur Profil-Update** — falls schon vorhanden
+Klicken Sie auf **Zulieferer einladen**. Nur die E-Mail-Adresse ist Pflicht. Firma, Ansprechpartner, Branche, Risiko-Segment (hoch, mittel, niedrig) und ein Hinweis für die Einladung sind freiwillig. Mit der Firma finden Sie den Eintrag in der Liste leichter wieder.
 
-Lieferant bekommt Mail mit Link, registriert sich kostenlos im Basis-Plan, beantwortet, Sie sehen Antworten.
+Der Zulieferer bekommt eine E-Mail mit einem Link, legt ein kostenloses Konto an und beantwortet den [Fragebogen](/lieferkette/self-assessment/). Haben Sie [eigene Fragen](/lieferkette/eigene-fragen/) angelegt, bekommt er sie am Ende dazu. Sobald er fertig ist, erscheint sein Ergebnis in Ihrer Liste.
 
-## Status pro Lieferant
+## Mehrere auf einmal
 
-- **Eingeladen** — Mail raus, noch keine Antwort
-- **In Bearbeitung** — Lieferant ist dran
-- **Abgeschlossen** — Score sichtbar
-- **Veraltet** — letzte Antwort > 12 Monate
-- **Abgelöst** — Sie werden nicht mehr mit ihm arbeiten
+Mit **CSV-Import** laden Sie bis zu 50 Zulieferer auf einmal ein. Die Datei darf höchstens 1 MB groß sein, die Spalten sind mit Komma getrennt. Vor dem Versand sehen Sie eine Vorschau.
 
-## Risiko-Klasse pflegen
+## Wie viele Zulieferer sind enthalten?
 
-Pro Lieferant einstellbar. Beeinflusst:
-- Wie streng die Re-Assessment-Erinnerung kommt
-- Ob er im „Hochrisiko“-Filter erscheint
-- Welche Score-Schwelle als kritisch gilt
+| Tarif | Zulieferer |
+|---|---|
+| Kostenlos | 1 Test-Einladung |
+| Team (199 € im Monat, netto) | bis 25 |
+| Enterprise (499 € im Monat, netto) | unbegrenzt |
 
-## Massenaktionen
+Offene Einladungen zählen mit. Ziehen Sie eine zurück, wird der Platz wieder frei.
 
-- **Massen-Einladung** — CSV hochladen mit Firma + Mail-Spalte
-- **Massen-Re-Assessment** — alle Lieferanten >12 Monate alt eine Sammel-Mail
-- **Massen-Export** — Lieferanten-Liste als Excel inkl. Scores
+## Erinnern
 
-## Tipps
+Hat ein Zulieferer noch kein Konto angelegt, erinnern wir ihn nach 7, 14 und 21 Tagen von selbst per E-Mail.
 
-- **Erst Pareto**: konzentrieren Sie sich auf die 20 % kritischen Lieferanten, die 80 % Ihres Risikos abdecken.
-- **Auftrags-Wertgrenze** mit Risiko-Klasse verknüpfen — z.B. „alle Lieferanten > 50k €/Jahr automatisch kritisch“.
+Sie können auch selbst erinnern: Öffnen Sie die Einladung mit einem Klick auf den Namen und wählen Sie **Erinnerung senden**. Solange noch kein Zulieferer geantwortet hat, steht der Knopf auch über der Liste und gilt dann für alle offenen Einladungen.
+
+Zwischen zwei E-Mails liegen mindestens drei Tage. Wer Erinnerungen abbestellt hat, bekommt keine mehr. In beiden Fällen sagt Ihnen die App, dass nichts verschickt wurde. Rufen Sie dann am besten an.
+
+## Entfernen
+
+Über den Papierkorb ziehen Sie eine Einladung zurück oder nehmen einen Zulieferer aus Ihrer Liste. Sein Konto und sein Ergebnis bleiben bei ihm bestehen.

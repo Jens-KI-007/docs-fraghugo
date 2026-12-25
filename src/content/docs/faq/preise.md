@@ -57,7 +57,7 @@ Alle Preise **netto**. Bei B2B-Kunden mit gültiger USt-ID innerhalb EU: Reverse
 - **Monatlich**: zum Periodenende, keine Kündigungsfrist über Monat hinaus
 - **Jährlich**: zum Periodenende (also nach 12 Monaten)
 - Kündigung über das **Stripe-Kundenportal** — kein Anruf, keine Mail nötig
-- Nach dem Vertragsende können Sie Ihre Daten noch **mindestens 30 Tage** [herunterladen](/erste-schritte/datenexport/)
+- Nach dem Vertragsende können Sie Ihre Daten noch **30 Tage** [herunterladen](/erste-schritte/datenexport/)
 
 ## Rechnungen
 
