@@ -17,11 +17,11 @@ Wer den Schlüssel hat, sieht die Ergebnisse Ihrer Zulieferer und kann in Ihrem 
 
 ## Aufruf
 
-Die Adresse beginnt immer mit `https://supabase.cuttofame.com/functions/v1/api-v1`. Der Schlüssel steht in der Kopfzeile `X-API-Key`:
+Die Adresse beginnt immer mit `https://supabase.cuttofame.com/functions/v1/api-v1`. Der Schlüssel steht in der Kopfzeile `X-API-Key`. In den Beispielen kommt er aus der Umgebungsvariable `HUGO_SCHLUESSEL`, so landet er in keinem Skript:
 
 ```bash
 curl https://supabase.cuttofame.com/functions/v1/api-v1/suppliers \
-  -H "X-API-Key: hs_IhrSchluessel"
+  -H "X-API-Key: $HUGO_SCHLUESSEL"
 ```
 
 | Aufruf | Ergebnis |
@@ -57,7 +57,7 @@ Hat ein Zulieferer noch kein Ergebnis, ist `latest_assessment` leer (`null`). Zi
 
 ```bash
 curl -X POST https://supabase.cuttofame.com/functions/v1/api-v1/invitations \
-  -H "X-API-Key: hs_IhrSchluessel" \
+  -H "X-API-Key: $HUGO_SCHLUESSEL" \
   -H "Content-Type: application/json" \
   -d '{"email": "it@muster-logistik.example", "company_name": "Muster Logistik GmbH"}'
 ```
