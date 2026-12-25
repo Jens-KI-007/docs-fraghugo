@@ -91,6 +91,10 @@ die Einrichtung, der CRA meldet das Produkt. Es kann sein, dass beides zugleich 
 Enthalten in **Hugo ISMS Enterprise**. Wer diesen Tarif hat, braucht Hugo Hersteller nicht
 zusätzlich zu buchen.
 
+Endet Hugo Hersteller, bleibt Ihre Akte zwölf Monate lesbar, auch der Prozessnachweis lässt
+sich weiter herunterladen. Neue Einträge und Meldungen sind dann nicht mehr möglich. Das gilt
+nach einer Kündigung genauso wie nach dem Wechsel von ISMS Enterprise in eine kleinere Stufe.
+
 ## Was wir nicht tun
 
 - **Wir melden nicht für Sie.** Die Uhr rechnet, der Export ist feldgenau vorbereitet — abgeben
