@@ -43,7 +43,7 @@ Legen Sie die Datei nicht in einen Ordner, auf den alle zugreifen, und löschen 
 | `09-schulungen` | Schulungsstand und Nachweise, eigene Schulungen, Phishing-Kampagnen mit Kennzahlen |
 | `10-hugo-prueft` | Fälle und Rückfragen aus „Hugo prüft“ |
 | `11-website` | Website-Prüfungen mit allen Prüfpunkten |
-| `12-lieferkette` | Selbstauskünfte, Zulieferer, Maßnahmen und Zertifikate |
+| `12-lieferkette` | Ihre Selbstauskunft mit Maßnahmen und Zertifikaten, Ihre Zulieferer mit Ergebnis, Notizen und eigenen Fragen |
 | `13-hinweisgeber` | Meldungen von Hinweisgebern, nur auf ausdrücklichen Wunsch |
 | `dateien` | Ihre hochgeladenen Dateien im Original |
 
@@ -66,6 +66,7 @@ Häkchen **„Meldungen von Hinweisgebern einschließen“** setzen. Geben Sie e
 - Kennwörter, Schlüssel und die Verbindungen zu anderen Diensten, zum Beispiel zu Microsoft 365
 - Rechnungen und Abos: Sie stehen im Kundenportal unter „Abrechnung“
 - wer in einer Phishing-Simulation geklickt hat. Die Kennzahlen je Kampagne sind dabei
+- die einzelnen Antworten, Auswertungen und Maßnahmenpläne Ihrer Zulieferer. Deren Ergebnis ist dabei
 - Arbeitsunterlagen von frag.hugo und technische Zwischenstände
 
 Kann Ihr Konto einen Eintrag nicht lesen, etwa weil er zu einem anderen Benutzerkonto gehört, steht das unter dem Knopf
