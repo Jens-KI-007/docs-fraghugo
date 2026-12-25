@@ -14,7 +14,7 @@ Nach dem [Self-Assessment](/lieferkette/self-assessment/) steht Ihr Ergebnis unt
 
 ## Freigaben
 
-Hat ein Auftraggeber Sie eingeladen, sieht er Ihr Ergebnis, sobald Sie den Fragebogen abgeschlossen haben. Auf der Ergebnisseite können Sie jede Freigabe einzeln **widerrufen** und später wieder erteilen.
+Hat ein Auftraggeber Sie eingeladen, sieht er Ihr Ergebnis, sobald Sie den Fragebogen abgeschlossen haben. Auf der Ergebnisseite können Sie jede Freigabe einzeln **widerrufen** und später wieder erteilen. Nach dem Widerruf sieht der Auftraggeber nur noch Ihren Firmennamen und dass die Freigabe fehlt.
 
 | Der Auftraggeber sieht | Der Auftraggeber sieht nicht |
 |---|---|

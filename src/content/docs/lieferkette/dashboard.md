@@ -22,11 +22,16 @@ Zu jedem Zulieferer stehen Firma, Branche, Score, Stufe, Datum des letzten Asses
 | Ausstehend | Er ist angemeldet, hat den Fragebogen aber noch nicht abgeschlossen |
 | Aktiv | Das Ergebnis liegt vor und gilt |
 | Abgelaufen | Das Ergebnis ist älter als drei Monate |
+| Freigabe zurückgezogen | Der Zulieferer zeigt Ihnen sein Ergebnis nicht mehr |
 | Konto gelöscht | Der Zulieferer hat sein Konto gelöscht |
 
 ## Zulieferer öffnen
 
 Ein Klick auf den Namen öffnet die Akte: Stammdaten, Ergebnis, Antworten auf Ihre [eigenen Fragen](/lieferkette/eigene-fragen/), Ihre Notiz und der AV-Vertrag als PDF (höchstens 10 MB). Notiz und Vertrag sieht nur Ihre Firma. Die Antworten auf die 50 Standardfragen bleiben beim Zulieferer.
+
+## Wenn ein Zulieferer die Freigabe zurückzieht
+
+Der Eintrag bleibt in Ihrer Liste und trägt den Status **Freigabe zurückgezogen**. Score, Stufe und Badge sehen Sie nicht mehr, auch nicht in Ihren Berichten. Ihre Notiz und der AV-Vertrag bleiben in der Akte. Der Eintrag zählt nicht mehr zu Ihren gebuchten Zulieferern. Erteilt der Zulieferer die Freigabe wieder, ist das Ergebnis sofort zurück. Brauchen Sie den Eintrag nicht mehr, entfernen Sie ihn über den Papierkorb.
 
 ## Wenn ein Zulieferer sein Konto löscht
 
