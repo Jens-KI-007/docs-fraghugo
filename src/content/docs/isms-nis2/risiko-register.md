@@ -1,21 +1,27 @@
 ---
 title: Risiko-Register
-description: Risiken nach Eintrittswahrscheinlichkeit und Schaden bewerten, 47 Gefährdungen des BSI übernehmen und die Behandlung festhalten.
+description: Risiken nach Eintrittswahrscheinlichkeit und Schaden bewerten, 51 typische Gefährdungen übernehmen und die Behandlung festhalten.
 ---
 
 ![Risiko-Register mit Heat-Map](/screenshots/isms-nis2/risiko-register.png)
 
 Hier steht, **was schiefgehen kann**, wie wahrscheinlich es ist und was Sie dagegen tun.
 
-## Mit den Gefährdungen des BSI beginnen
+## Mit dem Gefährdungskatalog beginnen
 
-Mit **47 BSI-Gefährdungen importieren** übernehmen Sie die elementaren Gefährdungen des BSI (G 0.1 bis G 0.47) als
-Risiken. Hugo trägt Startwerte ein. Das sind Platzhalter: Gehen Sie jedes Risiko durch und bewerten Sie es für Ihren
-Betrieb. Ein zweiter Import legt nichts doppelt an.
+Hugo bringt einen eigenen Katalog mit **51 typischen Gefährdungen** aus dem Alltag kleiner und mittlerer Firmen mit, geordnet
+nach neun Bereichen, zum Beispiel „Angriffe von außen“, „Dienstleister und Cloud“ oder „Haus, Strom und Leitungen“. Mit
+**51 Gefährdungen übernehmen** legen Sie alle auf einmal als Risiken an. Hugo trägt Startwerte ein. Das sind Platzhalter:
+Gehen Sie jedes Risiko durch und bewerten Sie es für Ihren Betrieb. Später übernimmt der Knopf nur, was noch fehlt.
+
+Bis zum 25. Dezember 2026 stand hier die Liste der elementaren Gefährdungen des BSI. Risiken, die Sie daraus angelegt hatten,
+sind der passenden neuen Gefährdung zugeordnet. Ihre Texte, Bewertungen und Maßnahmen sind unverändert. Hatten Sie zu einem
+Risiko nichts geschrieben, steht dort teils ein Stichwort, damit Sie ähnliche Risiken unterscheiden können. Verlangt ein
+Kunde oder Prüfer ausdrücklich die Gefährdungen des BSI, finden Sie sie im IT-Grundschutz-Kompendium auf der Website des BSI.
 
 ## Ein Risiko anlegen oder bewerten
 
-- **Bedrohung** aus der Liste des BSI
+- **Gefährdung** aus dem Katalog; darunter steht, was damit gemeint ist
 - **Schwachstelle / Kontext**: warum es bei Ihnen passieren könnte und welche Systeme betroffen wären
 - **Eintrittswahrscheinlichkeit** von 1 bis 5
 - **Schaden** von 1 bis 5, getrennt für Vertraulichkeit, Integrität und Verfügbarkeit

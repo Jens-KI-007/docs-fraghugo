@@ -74,7 +74,7 @@ Hugo Hersteller arbeitet am Produkt. Das Managementsystem darum herum gehört in
 [Hugo ISMS](/isms-nis2/uebersicht/):
 
 - Asset-Register mit CIA-Klassifikation und Schutzbedarfsfeststellung
-- Risiko-Register mit den elementaren BSI-Bedrohungen
+- Risiko-Register mit 51 typischen Gefährdungen als Startpunkt
 - ISO 27001 Annex A mit Reifegrad und Statement of Applicability
 - Audit-Exporte und externer Auditor-Zugang
 

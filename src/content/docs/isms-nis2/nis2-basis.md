@@ -25,7 +25,7 @@ engeren Sinn. Im NIS2-Dashboard erscheinen sie als gesperrte Karten mit Preis �
 als leere Balken, damit Ihr Score nicht künstlich niedrig aussieht:
 
 - Asset-Register mit CIA-Klassifikation und Schutzbedarfsfeststellung
-- Risiko-Register mit den 47 elementaren BSI-Bedrohungen
+- Risiko-Register mit 51 typischen Gefährdungen als Startpunkt
 - ISO 27001 Annex A mit Reifegrad und Statement of Applicability
 - Audit-Exporte und externer Auditor-Zugang
 
