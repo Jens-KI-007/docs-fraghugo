@@ -34,3 +34,5 @@ Zwischen zwei E-Mails liegen mindestens drei Tage. Wer Erinnerungen abbestellt h
 ## Entfernen
 
 Über den Papierkorb ziehen Sie eine Einladung zurück oder nehmen einen Zulieferer aus Ihrer Liste. Sein Konto und sein Ergebnis bleiben bei ihm bestehen.
+
+Ihre Notiz, der hinterlegte AV-Vertrag und die Kontaktdaten aus der Einladung werden sofort gelöscht. Ihr Protokoll hält fest, wer wann welche Firma entfernt hat. Haben Sie eine offene Einladung zurückgezogen, steht dort auch die eingeladene E-Mail-Adresse. Sie wird nach 30 Tagen automatisch entfernt.

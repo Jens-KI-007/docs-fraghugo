@@ -141,7 +141,7 @@ export default defineConfig({
 						{ label: 'Profile lesen (Auftraggeber)', slug: 'lieferkette/fuer-auftraggeber-profile' },
 						{ label: 'Zulieferer verwalten', slug: 'lieferkette/zulieferer' },
 						{ label: 'Eigene Fragen', slug: 'lieferkette/eigene-fragen' },
-						{ label: 'Reports', slug: 'lieferkette/reports' },
+						{ label: 'Berichte', slug: 'lieferkette/reports' },
 					],
 				},
 				{
