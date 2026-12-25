@@ -66,6 +66,7 @@ export default defineConfig({
 						{ label: 'Aufgaben in Ihrem Werkzeug', slug: 'erste-schritte/aufgaben-im-werkzeug' },
 						{ label: 'Benachrichtigungen', slug: 'erste-schritte/notifications' },
 						{ label: 'Upgrade & Tarife', slug: 'erste-schritte/upgrade' },
+						{ label: 'Alle Daten herunterladen', slug: 'erste-schritte/datenexport' },
 						{ label: 'AV-Vertrag mit frag.hugo', slug: 'erste-schritte/av-vertrag' },
 					],
 				},

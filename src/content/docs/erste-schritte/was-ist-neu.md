@@ -3,6 +3,12 @@ title: Was ist neu
 description: Die App ist neu geordnet — Bereiche statt Einzelpunkte, „Ihr Weg“ auf der Startseite. Hier steht, wo Sie jeden bisherigen Menüpunkt finden.
 ---
 
+## Dezember 2026: Alle Daten in einer Datei
+
+Unter **Einstellungen → Daten & Datenschutz** laden Sie alle Einträge Ihrer Firma aus allen Bereichen samt hochgeladenen
+Dateien als ZIP-Datei herunter. Hugo zählt mit und sagt Ihnen, ob etwas fehlt.
+[Alle Daten herunterladen](/erste-schritte/datenexport/)
+
 ## Dezember 2026: Auswahl vor dem Personal-Abgleich
 
 Bevor Hugo Mitarbeitende aus Microsoft 365, Personio oder Google Workspace übernimmt, sehen Sie alle Konten mit einem

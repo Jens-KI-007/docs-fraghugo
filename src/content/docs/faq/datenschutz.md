@@ -41,13 +41,13 @@ Nicht zugreifend:
 
 ## Kann ich meine Daten exportieren?
 
-Ja, immer. **Einstellungen → Daten-Export** → ZIP mit allen Ihren Daten als JSON + PDFs. Das ist nicht nur DSGVO-Pflicht (Art. 20), sondern auch eine ehrliche Lock-in-Freiheit von uns.
+Ja, jederzeit. Unter **Einstellungen → Daten & Datenschutz** lädt der Hauptadministrator eine ZIP-Datei mit allen Einträgen Ihrer Firma (JSON und CSV für Excel) und den hochgeladenen Dateien herunter. [Alle Daten herunterladen](/erste-schritte/datenexport/)
 
 ## Was passiert nach Kündigung?
 
-- **90 Tage** bleiben Ihre Daten erreichbar, Sie können exportieren
-- Nach 90 Tagen: **automatische Komplett-Löschung** (alle Datensätze + alle Backups)
-- **Bestätigungs-PDF** der Löschung wird Ihnen per Mail geschickt
+- Nach dem Vertragsende können Sie Ihre Daten noch **mindestens 30 Tage** [herunterladen](/erste-schritte/datenexport/) (AGB § 6.7).
+- Danach dürfen wir die Daten löschen, soweit keine gesetzliche Aufbewahrungsfrist entgegensteht.
+- Möchten Sie, dass wir sofort löschen und Ihnen das bestätigen, schreiben Sie an [support@fraghugo.de](mailto:support@fraghugo.de).
 
 ## Auftragsverarbeitung — gibt es einen AVV mit frag.hugo?
 

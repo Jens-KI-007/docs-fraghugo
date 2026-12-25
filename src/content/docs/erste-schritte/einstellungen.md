@@ -42,6 +42,11 @@ Wenn Sie mehrere Firmen betreuen (DSB-Modell), sehen Sie hier alle. Sie können 
 - **Rechnungen** als PDF herunterladen (12 Monate rückwirkend).
 - **Plan ändern** öffnet das Stripe-Customer-Portal — Up/Downgrade, Zahlungsmethode ändern, Abo kündigen.
 
+## Alle Daten herunterladen
+
+Ganz unten unter **Daten & Datenschutz** lädt der Hauptadministrator alle Daten der Firma als ZIP-Datei herunter.
+[Was darin steht](/erste-schritte/datenexport/)
+
 ## Abmelden
 
 Rechts unten — beendet die Sitzung in diesem Browser. Andere Geräte bleiben eingeloggt.

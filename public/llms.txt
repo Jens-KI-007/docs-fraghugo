@@ -26,6 +26,7 @@ Art. 50 KI-VO eingeordnet, mit Norm und Beispiel für den Hinweis),
 - [Aufgaben in Ihrem Werkzeug](https://docs.fraghugo.de/erste-schritte/aufgaben-im-werkzeug/): Hugo schreibt, was als Nächstes fällig ist, als Aufgaben in Trello, monday.com, Asana oder Microsoft Planner oder über eine Web-Adresse in Make, Zapier oder n8n.
 - [Benachrichtigungen](https://docs.fraghugo.de/erste-schritte/notifications/): Die Glocke oben rechts: wann erscheint was, wie schalten Sie Lärm ab.
 - [Upgrade & Tarife](https://docs.fraghugo.de/erste-schritte/upgrade/): Wie Sie auf einen höheren Plan wechseln, was im Preis enthalten ist und wie das Stripe-Checkout läuft.
+- [Alle Daten herunterladen](https://docs.fraghugo.de/erste-schritte/datenexport/): So laden Sie alle Daten Ihrer Firma aus Hugo als ZIP-Datei herunter, was darin steht, in welchen Formaten und was bewusst fehlt.
 - [AV-Vertrag mit frag.hugo](https://docs.fraghugo.de/erste-schritte/av-vertrag/): Den Auftragsverarbeitungsvertrag nach Art. 28 DSGVO für Hugo Safe, Hugo Learn oder beides selbst ausfüllen und als Word-Datei herunterladen.
 
 ## KI-Assistent
