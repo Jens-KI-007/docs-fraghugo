@@ -1,11 +1,17 @@
 ---
 title: Verarbeitungsverzeichnis (VVT)
-description: Pflicht-Liste aller Datenverarbeitungen nach Art. 30 DSGVO — mit KI-Vorschlägen, AVV-Verknüpfung und Behörden-Export.
+description: Liste aller Datenverarbeitungen nach Art. 30 DSGVO — mit KI-Vorschlägen, AVV-Verknüpfung und Behörden-Export.
 ---
 
 ![VVT-Übersicht mit allen Verarbeitungen](/screenshots/datenschutz/vvt.png)
 
-Die Pflicht-Übersicht aller Verarbeitungen personenbezogener Daten. Wenn die Aufsichtsbehörde anruft, ist das **das erste Dokument**, das sie sehen will.
+Die Übersicht aller Verarbeitungen personenbezogener Daten. Wenn die Aufsichtsbehörde anruft, ist das meist **das erste Dokument**, das sie sehen will.
+
+:::note[Für wen ist es Pflicht?]
+Ab 1.000 Beschäftigten ist das volle Verzeichnis Pflicht. Kleinere Unternehmen müssen Verarbeitungen mit voraussichtlich hohem Risiko eintragen und Kerntätigkeiten, für die ein Datenschutzbeauftragter nötig ist, etwa die umfangreiche Verarbeitung von Gesundheitsdaten (Art. 30 Abs. 5 DSGVO).
+
+Wir empfehlen das ganze Verzeichnis trotzdem: Auskünfte, Löschfristen und Datenschutzhinweise brauchen dieselben Angaben.
+:::
 
 Übernehmen Sie einen Dienst unter [Erkannte Dienste](/datenschutz/erkannte-dienste/), legt Hugo auf Wunsch die
 passenden Entwürfe hier gleich mit an.
