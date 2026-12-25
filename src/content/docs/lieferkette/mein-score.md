@@ -32,8 +32,25 @@ Mit Premium (49 € im Monat, netto) kommen dazu:
 
 - ein **Badge** für Ihre Website, ab Stufe C
 - ein **PDF-Zertifikat** mit QR-Code, der auf die Prüfseite führt
-- eine **Maßnahmenliste** für Ihre drei schwächsten Kategorien
-- der **Branchen-Benchmark**, sobald genug Vergleichswerte vorliegen
+- ein **Maßnahmenplan** zu Ihren wichtigsten offenen Fragen
+- der **Verlauf** Ihrer Ergebnisse
+- der **Branchenvergleich**, sobald genug Firmen Ihrer Branche ein Ergebnis haben
+
+### Maßnahmenplan
+
+Klicken Sie auf der Ergebnisseite auf **Maßnahmenplan erstellen**. Nach höchstens einer Minute steht zu Ihren bis zu acht wichtigsten offenen Fragen je eine Maßnahme da, mit Schritten, Aufwand und den Punkten, die sie im Score bringt. Offen ist eine Frage, die Sie mit „Nein“ oder „Teilweise“ beantwortet haben.
+
+Den Text schreibt eine KI. Sie bekommt Ihre Branche, die Mitarbeiterzahl und die offenen Fragen, aber weder Ihren Firmennamen noch Ihre Kommentare. Prüfen Sie jeden Punkt, bevor Sie ihn umsetzen. Hat Ihre Firma die KI-Funktionen unter **Einstellungen → Organisation** ausgeschaltet, wird kein Plan erstellt.
+
+Zu jedem Assessment gibt es einen Plan. Nach dem nächsten Assessment erstellen Sie einen neuen.
+
+### Verlauf
+
+Ab dem zweiten Assessment sehen Sie Datum, Score, Stufe und die Änderung zum vorigen Ergebnis. Ein Klick auf das Datum öffnet das alte Ergebnis.
+
+### Branchenvergleich
+
+Der Vergleich zeigt, ob Sie über, im oder unter dem Schnitt Ihrer Branche liegen. Er erscheint, sobald mindestens fünf andere Firmen Ihrer Branche in den letzten zwölf Monaten ein Assessment abgeschlossen haben. Der Schnitt ist auf fünf Punkte gerundet, damit niemand auf eine einzelne Firma schließen kann. Ihr Auftraggeber sieht den Vergleich nicht.
 
 ## Badge für Ihre Website
 
